@@ -135,9 +135,13 @@
         "EP02-003"
       ],
       "scope": "Audit cuts 006–014 for B10/B11 background continuity; establish reference-based canonical location sheets before revising affected drafts only",
-      "acceptance": "Existing reference evidence, private floor plans and angle sheets, explicit user approval of unresolved geometry before revised art; comparison of fixed landmarks across cuts; v01 preserved; no unrelated changes",
+      "acceptance": "Existing reference evidence, private floor plans and angle sheets, explicit user approval of unresolved geometry before revised art; comparison of fixed landmarks across cuts; v01 preserved; no unrelated changes; verify both user-specified constraints in each relevant view and affected panel",
       "approval": "pending",
-      "limitations": "User-reported defect confirmed as feedback; director has not independently inspected batch pixels; exact defective panels and reference conflicts not yet verified"
+      "limitations": "User-reported defect confirmed as feedback; director has not independently inspected batch pixels; exact defective panels and reference conflicts not yet verified",
+      "user_constraints": [
+        "B11 staff room: no classroom chalkboard; preserve existing administrative whiteboard only if supported by approved references, not as a teaching chalkboard.",
+        "B10 music room: no furniture obstructing the chalkboard; preserve a clear, usable writing surface and verify placement from all relevant angles."
+      ]
     }
   ],
   "next": "EP02-003R",
