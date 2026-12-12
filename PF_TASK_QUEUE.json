@@ -130,7 +130,7 @@
     },
     {
       "id": "EP02-003R",
-      "status": "private_proposal_ready_source_verification_pending",
+      "status": "owner_review_pending",
       "owner": "Work / Codex, configuration unverified",
       "depends_on": [
         "EP02-003"
@@ -138,18 +138,18 @@
       "scope": "Audit cuts 006–014 for B10/B11 background continuity; establish reference-based canonical location sheets before revising affected drafts only",
       "acceptance": "Existing reference evidence, private floor plans and angle sheets, explicit user approval of unresolved geometry before revised art; comparison of fixed landmarks across cuts; v01 preserved; no unrelated changes; verify both user-specified constraints in each relevant view and affected panel",
       "approval": "pending",
-      "limitations": "Original private photo pixels unverified. Prior photo analysis and authorized desk reference used. Metrics, door operation and unassigned furniture remain provisional. No measured construction clearance, no art changes.",
+      "limitations": "Working geometry only. Dimensions, door operation and unassigned seating remain unresolved. No artwork modified.",
       "user_constraints": [
         "B11 staff room: no classroom chalkboard; preserve existing administrative whiteboard only if supported by approved references, not as a teaching chalkboard.",
         "B10 music room: no furniture obstructing the chalkboard; preserve a clear, usable writing surface and verify placement from all relevant angles."
       ],
-      "result": "PF_APPROVAL_LEDGER.json private_review_EP02_003R @ bd173cb1",
-      "verification": "139 source files and 20 additional local images screened at contact size. 12 v01 files visually audited and hash matched. Two plans, eight cameras, sixteen lighting views derived from two shared geometry models. Static clearance checks and 3395 B10 surface samples per view passed in six views. No B11 teaching board. Both private file receipts checked.",
-      "errors": "Original photo transfer DNS failure and signed-out preview. Original photo comparison outstanding.",
-      "next": "Compare two private desk photos, resolve owner decisions on both sheets and affected list. Keep production on hold until explicit approval. Then require approved versions for all future episodes and new version files only."
+      "result": "PF_APPROVAL_LEDGER.json private_review_EP02_003R v02 @ f1fc8c9b",
+      "verification": "Both private photos inspected directly. 2 plans, 9 cameras and 18 day/night projections. All 38 embedded images decoded, 12 existing artwork hashes unchanged. Static footprint clearance passed, B10 board 3395/3395 samples clear in each of 6 views. B11 administrative board only. Both private storage receipts matched byte counts.",
+      "errors": "Original access failure resolved by owner-supplied attachments.",
+      "next": "Explicit owner approval of v02 location sheets and affected panel list. Then use approved references across all episodes. Preserve every prior version."
     }
   ],
-  "next": "EP02-003R private photo comparison and owner review",
+  "next": "EP02-003R owner review of v02",
   "waiting_for": [
     "Canonical location sheet review and user approval before affected artwork revision",
     "EP02-002 individual final review",
