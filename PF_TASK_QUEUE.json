@@ -216,7 +216,7 @@
     },
     {
       "id": "PF-013A",
-      "status": "submitted_for_review",
+      "status": "director_reviewed_geometry_owner_approval_pending",
       "scope": "Prepare priority background references only: B11, B10, B06, B16; reuse approved artwork, no episode redraw.",
       "depends_on": [
         "PF-011A",
@@ -227,7 +227,8 @@
       "limitations": "Illustrative geometry only. Door, unassigned seats, equipment, storage, gate and home links unresolved. Local browser binary absent, interaction untested. Legacy prop and phone UI path misses outside required background set. Private QA log inside archive.",
       "owner": "Work / Codex",
       "result": "PF-013A_Private_v01.zip",
-      "verification": "119 baseline WebPs and 7 additional comparisons visually surveyed and matched against v03 source hashes. Location collections 3/4/33/28 including contextual inserts. 16 interiors camera setups, 38 lighting projections, 20+20 student furniture, 16 office seats, 19270 board rays clear. Exterior vector geometry matched. 13 PDF pages rendered, static paths checked, ZIP 171 entries passed CRC and readback."
+      "verification": "119 baseline WebPs and 7 additional comparisons visually surveyed and matched against v03 source hashes. Location collections 3/4/33/28 including contextual inserts. 16 interiors camera setups, 38 lighting projections, 20+20 student furniture, 16 office seats, 19270 board rays clear. Exterior vector geometry matched. 13 PDF pages rendered, static paths checked, ZIP 171 entries passed CRC and readback.",
+      "director_review": "Private archive received; SHA256 matches receipt and ZIP CRC passed. Director visually inspected five plan/scale images and 17 daytime views via contact sheet. Geometry reference only, not final rendered webtoon art; home partial layout. Full source-art continuity, all lighting variants, browser interaction and final style not independently verified. No owner approval or episode edits."
     }
   ],
   "next": "PF-013A private review and owner decisions. Episode artwork held. PF-012 separate.",
