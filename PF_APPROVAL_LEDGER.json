@@ -524,7 +524,7 @@
   },
   "private_review_EP02_003": {
     "date": "2026-12-12",
-    "status": "director_review_pending",
+    "status": "revision_required_spatial_continuity",
     "location": "Private project folder only",
     "art_only": [
       {
@@ -634,6 +634,11 @@
     ],
     "qa": "EP02-003-private-QA-v01.json",
     "integration": "not_integrated",
-    "approval": "pending"
+    "approval": "pending",
+    "user_review": {
+      "date": "2026-12-12",
+      "issue": "User reports inconsistent music room and staff room backgrounds between cuts.",
+      "decision": "hold affected panels; preserve v01; individual approval pending; exact affected files to be determined by comparative review"
+    }
   }
 }
