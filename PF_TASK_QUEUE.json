@@ -92,21 +92,26 @@
     },
     {
       "id": "EP02-002",
-      "status": "ready_for_dispatch",
-      "owner": "Work (existing session; recommended High, actual model availability unverified)",
+      "status": "awaiting_director_review",
+      "owner": "Work / GPT-6, reasoning setting unverified",
       "depends_on": [
         "EP02-001"
       ],
-      "branch": "proposed independent EP02 branch; base pf-review-revisions-20261129 at 9227ed88c0c3f67ed19dc3ddd0dc05a870cb05d3",
+      "branch": "pf-review-revisions-20261129 @ 9227ed88c0c3f67ed19dc3ddd0dc05a870cb05d3 (read only, isolated private output)",
       "scope": "Verify existing visual references and produce pilot DRAFT art for cuts 2–4 only, subject to source and continuity gates; no redesign",
       "acceptance": "3 draft candidates or explicit blockers; exact file/version and visual QA records; private content stays private; no publication or integration",
       "approval": "pending",
-      "dispatch": "user to relay to existing specialist session"
+      "dispatch": "user assigned",
+      "result": "PF_APPROVAL_LEDGER.json private_review_EP02_002 @ 90b4169d",
+      "verification": "3 lossless WebP files decoded and inspected at review size. 4:5, 2:1, 4:5. Compared EP01 035/050/066 and 088/091/100/102/104. No text or UI. Three private storage receipts matched byte counts.",
+      "limitations": "Softer shading than primary references. 088 reference mismatch, 100 used. 004 angle reconstructed from 091, not a pixel reuse. Check anatomy and spatial continuity in director review. No viewer test or integration.",
+      "errors": "Reference count limit resolved. Initial 002 framing and 004 orientation corrected before export.",
+      "next": "Director review of exact v01 WebP hashes then user decision. No release."
     }
   ],
-  "next": "EP02-002",
+  "next": "EP02-002 director review",
   "waiting_for": [
-    "EP02-002 specialist result and user approval",
+    "Director review and explicit user approval of private v01 candidates",
     "original Studio B recovery (paused)"
   ]
 }
