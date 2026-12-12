@@ -216,7 +216,7 @@
     },
     {
       "id": "PF-013A",
-      "status": "B10_B11_owner_approved_other_locations_review_pending",
+      "status": "owner_approved_reference_geometry",
       "scope": "Prepare priority background references only: B11, B10, B06, B16; reuse approved artwork, no episode redraw.",
       "depends_on": [
         "PF-011A",
@@ -232,7 +232,8 @@
       "B10_revision": "B10 v02: owner superseded prior 20-seat paired layout with three columns of seven, 21 desks and 21 chairs, center occupied; retain all other locations, fixed fixtures and unobstructed board. Private ZIP received, CRC and manifest hashes verified; director inspected floor plan and six daytime views, geometry compared to v01 (152 initial fixed boxes identical, fixture list and six numeric camera poses identical; 21 seat records, seven per column). Dynamic circulation, physical dimensions, lighting variants and board-ray calculation not independently verified. Final v02 owner visual acceptance pending; no episode edits or release.",
       "B10_latest_owner_override": "2026-12-13 owner B10 override: three columns of paired individual desks, five rows per column, exactly 30 desks and 30 chairs (2×5×3), two longitudinal aisles. Supersedes v02 21-seat arrangement and earlier seating rules. Preserve B11 and other locations, fixed B10 architecture/fixtures and unobstructed chalkboard. B10 v03 preparation only, final visual approval pending. Actual revision not yet produced.",
       "B10_v03_review": "B10 v03 private ZIP received; SHA256 e9a188bde828ba02e3a48c00dd372df812c51dfca3ced1461412eb9855d2e329, CRC and manifest verified. Director inspected floor plan and six daylight views, confirmed 15 paired desks/30 individual desks and chairs, five rows and three paired columns, two aisles, board visible. First 152 fixed geometry boxes, fixture data and all six camera records equal to v02. Archive contains B10 only; no independent global file comparison. Physical measurements, dynamic movement and all lighting variants not independently verified. Owner visual approval pending; no episode edits.",
-      "owner_approval": "2026-12-13 owner explicitly approved B10 v03 (30 individual desks/chairs, 15 pairs, five rows, three paired columns) and retention of B11 v01 (16 seats, four islands, fixed owner-approved seat positions) as canonical spatial reference geometry. Approval is for background geometry, not final episode art or unresolved incidental details. Preserve earlier versions. Other locations and remaining preproduction tasks retain their existing status. No episode redraw or deployment authorized."
+      "owner_approval": "2026-12-13 owner explicitly approved B10 v03 (30 individual desks/chairs, 15 pairs, five rows, three paired columns) and retention of B11 v01 (16 seats, four islands, fixed owner-approved seat positions) as canonical spatial reference geometry. Approval is for background geometry, not final episode art or unresolved incidental details. Preserve earlier versions. Other locations and remaining preproduction tasks retain their existing status. No episode redraw or deployment authorized.",
+      "remaining_owner_approval": "2026-12-13 owner approved remaining submitted PF-013A v01 reference geometry for B06 and B16 and relative scale guide SC-01. Prior B10 v03 and B11 v01 approvals remain. Scope is submitted reference geometry only; unresolved incidental details and unseen spaces are not canon. Unproduced locations not approved. No episode redraw, publication or deployment authorized."
     },
     {
       "id": "PF-013A-B10-v02",
@@ -245,6 +246,17 @@
       "scope": "B10 only. 15 pairs, two aisles.",
       "status": "submitted_for_review",
       "verification": "PF-013A_B10_v03.zip SHA256 e9a188bde828ba02e3a48c00dd372df812c51dfca3ced1461412eb9855d2e329. 32 entries CRC and readback passed. 152 fixed elements and 6 cameras preserved, 14 projections, 19270 board rays clear. Static circulation verified, dynamic clearance untested."
+    },
+    {
+      "id": "PF-013B",
+      "status": "ready_for_user_dispatch",
+      "scope": "Prepare minimum necessary background references for three remaining essential locations (culture venue, school-front cafe, police interview room); reuse existing approved references; avoid unsupported detail.",
+      "depends_on": [
+        "PF-013A"
+      ],
+      "acceptance": "Private downloadable ZIP, reference evidence, compact floor plans and storyboard-required representative views, consistent scale; unresolved details flagged; no episode artwork or publication.",
+      "approval": "Preparation authorized; new references require owner review.",
+      "limitations": "Exact location codes and scene requirements to be checked against private source package; no new design canon by assumption."
     }
   ],
   "next": "PF-013A private review and owner decisions. Episode artwork held. PF-012 separate.",
