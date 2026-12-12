@@ -110,7 +110,7 @@
     },
     {
       "id": "EP02-003",
-      "status": "director_review_pending",
+      "status": "revision_required",
       "owner": "Work / Codex, model and reasoning configuration unverified",
       "depends_on": [
         "EP02-001",
@@ -119,18 +119,30 @@
       "scope": "Produce draft art for cuts 005–014 only using accepted pilot style and approved references; hold unresolved designs",
       "branch": "pf-review-revisions-20261129 @ 9227ed88c0c3f67ed19dc3ddd0dc05a870cb05d3 (read only)",
       "acceptance": "draft assets for each required panel or documented blockers; continuity and visual QA; private storage; no integration",
-      "approval": "pending",
+      "approval": "pending; user reported background continuity defect",
       "dispatch": "user assigned",
       "result": "PF_APPROVAL_LEDGER.json private_review_EP02_003 @ 0e91803c; private EP02-003-private-QA-v01.json",
       "verification": "10 cuts, 12 new panels and one reused crop. 13 lossless WebP files decoded, measured, SHA-256 recorded, visually compared at review size and verified against private upload receipts. Crop decoded RGB matches source. Pilot hashes verified.",
       "limitations": "Reference-based layout reconstruction. Minor prop and spacing variations. Director to check anatomy, geometry and overlay legibility. No viewer or integration test.",
       "errors": "Transfer helper DNS failure resolved via matching local pilot copies. Corrected 005, 012 and 014 before export.",
-      "next": "Director comparison and individual decisions. No release or integration."
+      "next": "EP02-003R"
+    },
+    {
+      "id": "EP02-003R",
+      "status": "ready_for_dispatch",
+      "owner": "existing artwork session; High recommended, actual setting unverified",
+      "depends_on": [
+        "EP02-003"
+      ],
+      "scope": "Audit cuts 006–014 for B10/B11 background continuity; establish reference-based canonical location sheets before revising affected drafts only",
+      "acceptance": "Existing reference evidence, private floor plans and angle sheets, explicit user approval of unresolved geometry before revised art; comparison of fixed landmarks across cuts; v01 preserved; no unrelated changes",
+      "approval": "pending",
+      "limitations": "User-reported defect confirmed as feedback; director has not independently inspected batch pixels; exact defective panels and reference conflicts not yet verified"
     }
   ],
-  "next": "EP02-003 director review",
+  "next": "EP02-003R",
   "waiting_for": [
-    "EP02-003 director review and individual approvals",
+    "Canonical location sheet review and user approval before affected artwork revision",
     "EP02-002 individual final review",
     "original Studio B recovery (paused)"
   ]
