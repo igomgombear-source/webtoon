@@ -899,7 +899,7 @@
     ],
     "verification": "119 baseline WebPs and 7 additional comparisons visually surveyed and matched against v03 source hashes. Location collections 3/4/33/28 including contextual inserts. 16 interiors camera setups, 38 lighting projections, 20+20 student furniture, 16 office seats, 19270 board rays clear. Exterior vector geometry matched. 13 PDF pages rendered, static paths checked, ZIP 171 entries passed CRC and readback.",
     "limitations": "Illustrative geometry only. Door, unassigned seats, equipment, storage, gate and home links unresolved. Local browser binary absent, interaction untested. Legacy prop and phone UI path misses outside required background set. Private QA log inside archive.",
-    "status": "pending director review and explicit owner approval. Existing owner constraints active. No episode edits or release."
+    "status": "owner approved submitted reference geometry; B10 superseded by v03"
   },
   "private_review_B10_v02": {
     "decision": "PF-013A B10 v02 · 2026-12-13 · Owner supersedes paired seating with 7 rows of 3 (left, center, right), 21 desks and 21 chairs. B10 only. Private review pending. No episode changes.",
@@ -938,5 +938,15 @@
       "B11 v01"
     ],
     "rule": "2026-12-13 owner explicitly approved B10 v03 (30 individual desks/chairs, 15 pairs, five rows, three paired columns) and retention of B11 v01 (16 seats, four islands, fixed owner-approved seat positions) as canonical spatial reference geometry. Approval is for background geometry, not final episode art or unresolved incidental details. Preserve earlier versions. Other locations and remaining preproduction tasks retain their existing status. No episode redraw or deployment authorized."
+  },
+  "owner_PF_013A_remaining_approval": {
+    "date": "2026-12-13",
+    "scope": [
+      "B06 v01",
+      "B16 v01",
+      "SC-01"
+    ],
+    "status": "approved reference geometry",
+    "rule": "2026-12-13 owner approved remaining submitted PF-013A v01 reference geometry for B06 and B16 and relative scale guide SC-01. Prior B10 v03 and B11 v01 approvals remain. Scope is submitted reference geometry only; unresolved incidental details and unseen spaces are not canon. Unproduced locations not approved. No episode redraw, publication or deployment authorized."
   }
 }
