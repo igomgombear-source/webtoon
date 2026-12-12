@@ -10,7 +10,7 @@
     "approved_asset_replacement_requires_user": true,
     "official_deploy_requires_user": true,
     "studio_new_development_paused": true,
-    "location_continuity": "B10 clear usable board, B11 no teaching board. After owner approval, exact approved B10/B11 model sheets required across all episodes. Compare fixed landmarks per panel and adjacent cuts. No unresolved architecture inferred."
+    "location_continuity": "All episodes including relevant existing arrivals: mandatory owner-supplied B06 photo, B10 approved v02 unchanged with fully accessible chalkboard, B11 2x2 islands (two desks facing two), no classroom chalkboard, existing administrative board only. Use private v03 sheets. Compare adjacent views. No unsupported geometry."
   },
   "tasks": [
     {
@@ -111,7 +111,7 @@
     },
     {
       "id": "EP02-003",
-      "status": "revision_required",
+      "status": "revised_candidates_pending_review",
       "owner": "Work / Codex, model and reasoning configuration unverified",
       "depends_on": [
         "EP02-001",
@@ -130,28 +130,28 @@
     },
     {
       "id": "EP02-003R",
-      "status": "owner_review_pending",
+      "status": "spatial_rules_active_director_review_pending",
       "owner": "Work / Codex, configuration unverified",
       "depends_on": [
         "EP02-003"
       ],
-      "scope": "Audit cuts 006–014 for B10/B11 background continuity; establish reference-based canonical location sheets before revising affected drafts only",
-      "acceptance": "Existing reference evidence, private floor plans and angle sheets, explicit user approval of unresolved geometry before revised art; comparison of fixed landmarks across cuts; v01 preserved; no unrelated changes; verify both user-specified constraints in each relevant view and affected panel",
-      "approval": "pending",
-      "limitations": "Working geometry only. Dimensions, door operation and unassigned seating remain unresolved. No artwork modified.",
+      "scope": "Apply approved location decisions to existing EP01 arrival and affected EP02 drafts. Preserve all versions.",
+      "acceptance": "Mandatory references active. Private versioned candidates only, visual comparison and original hash verification.",
+      "approval": "All episodes including relevant existing arrivals: mandatory owner-supplied B06 photo, B10 approved v02 unchanged with fully accessible chalkboard, B11 2x2 islands (two desks facing two), no classroom chalkboard, existing administrative board only. Use private v03 sheets. Compare adjacent views. No unsupported geometry.",
+      "limitations": "No measured dimensions or unconfirmed architecture. Individual drafts pending director review, including small equipment, grid margins, line details and conditional 011c. EP01 019c continuity alternate only. No integration or deployment.",
       "user_constraints": [
         "B11 staff room: no classroom chalkboard; preserve existing administrative whiteboard only if supported by approved references, not as a teaching chalkboard.",
         "B10 music room: no furniture obstructing the chalkboard; preserve a clear, usable writing surface and verify placement from all relevant angles."
       ],
-      "result": "PF_APPROVAL_LEDGER.json private_review_EP02_003R v02 @ f1fc8c9b",
-      "verification": "Both private photos inspected directly. 2 plans, 9 cameras and 18 day/night projections. All 38 embedded images decoded, 12 existing artwork hashes unchanged. Static footprint clearance passed, B10 board 3395/3395 samples clear in each of 6 views. B11 administrative board only. Both private storage receipts matched byte counts.",
-      "errors": "Original access failure resolved by owner-supplied attachments.",
-      "next": "Explicit owner approval of v02 location sheets and affected panel list. Then use approved references across all episodes. Preserve every prior version."
+      "result": "PF_APPROVAL_LEDGER.json private_review_EP02_003R v03 @ 707e1d4d",
+      "verification": "Verified 14 private storage receipts and byte counts, 12 WebP decodes and source dimensions, 13 previous EP02 hashes and 139 baseline files, 65 embedded previews, 2 plans, 9 cameras, 18 day/night projections. B10 model identical to v02, 3395/3395 board samples clear per view. B11 eight seats checked across two example islands. Static footprint and circulation checks passed. Visual comparisons at review size.",
+      "errors": "First office passes lacked clear opposed pairs. Revised before registration. Minor prop variations documented in private audit.",
+      "next": "Director review of 12 private candidates and retained panels. No automatic replacement. Continue hold on unrelated production."
     }
   ],
-  "next": "EP02-003R owner review of v02",
+  "next": "Director review of 12 private candidates and retained panels. No automatic replacement. Continue hold on unrelated production.",
   "waiting_for": [
-    "Canonical location sheet review and user approval before affected artwork revision",
+    "EP02-003R individual candidate decisions, including EP01 alternatives",
     "EP02-002 individual final review",
     "original Studio B recovery (paused)"
   ]
