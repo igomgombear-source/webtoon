@@ -216,7 +216,7 @@
     },
     {
       "id": "PF-013A",
-      "status": "B10_v03_director_reviewed_owner_visual_acceptance_pending",
+      "status": "B10_B11_owner_approved_other_locations_review_pending",
       "scope": "Prepare priority background references only: B11, B10, B06, B16; reuse approved artwork, no episode redraw.",
       "depends_on": [
         "PF-011A",
@@ -231,7 +231,8 @@
       "director_review": "Private archive received; SHA256 matches receipt and ZIP CRC passed. Director visually inspected five plan/scale images and 17 daytime views via contact sheet. Geometry reference only, not final rendered webtoon art; home partial layout. Full source-art continuity, all lighting variants, browser interaction and final style not independently verified. No owner approval or episode edits.",
       "B10_revision": "B10 v02: owner superseded prior 20-seat paired layout with three columns of seven, 21 desks and 21 chairs, center occupied; retain all other locations, fixed fixtures and unobstructed board. Private ZIP received, CRC and manifest hashes verified; director inspected floor plan and six daytime views, geometry compared to v01 (152 initial fixed boxes identical, fixture list and six numeric camera poses identical; 21 seat records, seven per column). Dynamic circulation, physical dimensions, lighting variants and board-ray calculation not independently verified. Final v02 owner visual acceptance pending; no episode edits or release.",
       "B10_latest_owner_override": "2026-12-13 owner B10 override: three columns of paired individual desks, five rows per column, exactly 30 desks and 30 chairs (2×5×3), two longitudinal aisles. Supersedes v02 21-seat arrangement and earlier seating rules. Preserve B11 and other locations, fixed B10 architecture/fixtures and unobstructed chalkboard. B10 v03 preparation only, final visual approval pending. Actual revision not yet produced.",
-      "B10_v03_review": "B10 v03 private ZIP received; SHA256 e9a188bde828ba02e3a48c00dd372df812c51dfca3ced1461412eb9855d2e329, CRC and manifest verified. Director inspected floor plan and six daylight views, confirmed 15 paired desks/30 individual desks and chairs, five rows and three paired columns, two aisles, board visible. First 152 fixed geometry boxes, fixture data and all six camera records equal to v02. Archive contains B10 only; no independent global file comparison. Physical measurements, dynamic movement and all lighting variants not independently verified. Owner visual approval pending; no episode edits."
+      "B10_v03_review": "B10 v03 private ZIP received; SHA256 e9a188bde828ba02e3a48c00dd372df812c51dfca3ced1461412eb9855d2e329, CRC and manifest verified. Director inspected floor plan and six daylight views, confirmed 15 paired desks/30 individual desks and chairs, five rows and three paired columns, two aisles, board visible. First 152 fixed geometry boxes, fixture data and all six camera records equal to v02. Archive contains B10 only; no independent global file comparison. Physical measurements, dynamic movement and all lighting variants not independently verified. Owner visual approval pending; no episode edits.",
+      "owner_approval": "2026-12-13 owner explicitly approved B10 v03 (30 individual desks/chairs, 15 pairs, five rows, three paired columns) and retention of B11 v01 (16 seats, four islands, fixed owner-approved seat positions) as canonical spatial reference geometry. Approval is for background geometry, not final episode art or unresolved incidental details. Preserve earlier versions. Other locations and remaining preproduction tasks retain their existing status. No episode redraw or deployment authorized."
     },
     {
       "id": "PF-013A-B10-v02",
