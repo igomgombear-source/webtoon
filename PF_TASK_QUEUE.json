@@ -249,17 +249,18 @@
     },
     {
       "id": "PF-013B",
-      "status": "ready_for_user_dispatch",
+      "status": "submitted_for_review",
       "scope": "Prepare minimum necessary background references for three remaining essential locations (culture venue, school-front cafe, police interview room); reuse existing approved references; avoid unsupported detail.",
       "depends_on": [
         "PF-013A"
       ],
       "acceptance": "Private downloadable ZIP, reference evidence, compact floor plans and storyboard-required representative views, consistent scale; unresolved details flagged; no episode artwork or publication.",
       "approval": "Preparation authorized; new references require owner review.",
-      "limitations": "Exact location codes and scene requirements to be checked against private source package; no new design canon by assumption."
+      "limitations": "Proposed geometry only. Initial occlusion adjusted. Static overlap and limited sightlines checked. Full blocking and dynamic clearance pending. No episode changes.",
+      "verification": "PF-013B_Private_v01.zip SHA256 d003e4d832ea538862d425f2806050cc272027adff5032e4fc9c9f475cfd69b8. 34 entries CRC and byte readback passed. 3 plans, 12 view files, 11 PDF pages rendered. Prior approved archive hashes preserved."
     }
   ],
-  "next": "PF-013A private review and owner decisions. Episode artwork held. PF-012 separate.",
+  "next": "PF-013B private review. Preserve PF-013A approvals. Episode artwork held. PF-012 separate.",
   "waiting_for": [
     "PF-013A background and scale sheets review, D1–D3 and remaining spatial decisions",
     "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
