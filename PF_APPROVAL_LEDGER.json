@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "source_branch": "pf-review-revisions-20261129",
   "source_commit": "9227ed88c0c3f67ed19dc3ddd0dc05a870cb05d3",
   "scope": "EP01 comparison candidates and explicit approved data flags; not complete approval history",
@@ -882,5 +882,23 @@
       "Create genuinely missing assets only; targeted corrections require owner authorization."
     ],
     "status": "active; individual asset approvals and independent audit pending"
+  },
+  "private_review_PF_013A": {
+    "date": "2026-12-13",
+    "receipt": {
+      "file": "PF-013A_Private_v01.zip",
+      "bytes": 30669320,
+      "sha256": "76ac2c80b24cd49d2c85aaae21da7d5a7d9b258509187b6e41443c5ead8b6ba3"
+    },
+    "scope": [
+      "B11",
+      "B10",
+      "B06",
+      "B16",
+      "SC-01"
+    ],
+    "verification": "119 baseline WebPs and 7 additional comparisons visually surveyed and matched against v03 source hashes. Location collections 3/4/33/28 including contextual inserts. 16 interiors camera setups, 38 lighting projections, 20+20 student furniture, 16 office seats, 19270 board rays clear. Exterior vector geometry matched. 13 PDF pages rendered, static paths checked, ZIP 171 entries passed CRC and readback.",
+    "limitations": "Illustrative geometry only. Door, unassigned seats, equipment, storage, gate and home links unresolved. Local browser binary absent, interaction untested. Legacy prop and phone UI path misses outside required background set. Private QA log inside archive.",
+    "status": "pending director review and explicit owner approval. Existing owner constraints active. No episode edits or release."
   }
 }
