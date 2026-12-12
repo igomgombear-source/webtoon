@@ -165,3 +165,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 
 - 2026-12-13 owner approved remaining submitted PF-013A v01 reference geometry for B06 and B16 and relative scale guide SC-01. Prior B10 v03 and B11 v01 approvals remain. Scope is submitted reference geometry only; unresolved incidental details and unseen spaces are not canon. Unproduced locations not approved. No episode redraw, publication or deployment authorized.
 - PF-013B: remaining three essential background references queued for private preparation. Actual worker dispatch and new asset production pending; no bulk artwork.
+
+- 2026-12-13 / PF-013B / Work Codex 설정 미확인. PF-013A 승인 기준 보존. 비공개 공간 도식 제출, 사용자 승인 대기. PF-013B_Private_v01.zip SHA256 d003e4d832ea538862d425f2806050cc272027adff5032e4fc9c9f475cfd69b8. 34 entries CRC and byte readback passed. 3 plans, 12 view files, 11 PDF pages rendered. Prior approved archive hashes preserved. Proposed geometry only. Initial occlusion adjusted. Static overlap and limited sightlines checked. Full blocking and dynamic clearance pending. No episode changes.
