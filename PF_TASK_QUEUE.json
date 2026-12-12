@@ -269,7 +269,7 @@
     },
     {
       "id": "PF-014",
-      "status": "ready_for_user_dispatch",
+      "status": "submitted_for_review",
       "scope": "Consolidate remaining essential non-background production references, reuse-first: verify already approved cast and costumes, prepare only storyboard-required missing costume states, recurring evidence/props, reusable digital UI components. No character redesign. No ordinary props or incidental vehicles.",
       "depends_on": [
         "PF-011A",
@@ -278,10 +278,11 @@
       ],
       "acceptance": "Private downloadable ZIP of actual needed references and reuse manifest; distinguish proposals and approvals; verify against approved storyboard and existing assets. No bulk artwork or publishing.",
       "approval": "Preparation authorized; genuinely new assets require owner review.",
-      "limitations": "Prior reconstructed inventory is not original 88-row matrix; exact asset needs require source verification. No assumed new character redesign."
+      "limitations": "Owner review pending for proposals and D4/D5. Legacy label lookup returned 404. Browser launch failed, mobile overlay verification outstanding. No episode edits or release.",
+      "verification": "PF-014_Private_v01.zip SHA256 8ffe8b3cc5d797f251e11699916d057278aa215445dd68eb029088ebde71b8f8. ZIP CRC and byte comparison passed for 77 entries. 34 reuse hashes, 36 SVG parses and renders, 12 PDF pages, 22 legacy screen groups checked. All approved geometry preserved."
     }
   ],
-  "next": "PF-013B private review. Preserve PF-013A approvals. Episode artwork held. PF-012 separate.",
+  "next": "PF-014 private review. Preserve approved geometry. Episode artwork held. PF-012 separate.",
   "waiting_for": [
     "PF-013A background and scale sheets review, D1–D3 and remaining spatial decisions",
     "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
