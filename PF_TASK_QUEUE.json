@@ -249,7 +249,7 @@
     },
     {
       "id": "PF-013B",
-      "status": "submitted_for_review",
+      "status": "director_reviewed_geometry_owner_approval_pending",
       "scope": "Prepare minimum necessary background references for three remaining essential locations (culture venue, school-front cafe, police interview room); reuse existing approved references; avoid unsupported detail.",
       "depends_on": [
         "PF-013A"
@@ -257,7 +257,8 @@
       "acceptance": "Private downloadable ZIP, reference evidence, compact floor plans and storyboard-required representative views, consistent scale; unresolved details flagged; no episode artwork or publication.",
       "approval": "Preparation authorized; new references require owner review.",
       "limitations": "Proposed geometry only. Initial occlusion adjusted. Static overlap and limited sightlines checked. Full blocking and dynamic clearance pending. No episode changes.",
-      "verification": "PF-013B_Private_v01.zip SHA256 d003e4d832ea538862d425f2806050cc272027adff5032e4fc9c9f475cfd69b8. 34 entries CRC and byte readback passed. 3 plans, 12 view files, 11 PDF pages rendered. Prior approved archive hashes preserved."
+      "verification": "PF-013B_Private_v01.zip SHA256 d003e4d832ea538862d425f2806050cc272027adff5032e4fc9c9f475cfd69b8. 34 entries CRC and byte readback passed. 3 plans, 12 view files, 11 PDF pages rendered. Prior approved archive hashes preserved.",
+      "director_review": "2026-12-13 PF-013B director received private ZIP; SHA256 matches worker receipt, 34 ZIP entries CRC passed and SHA256SUMS checked. Visually reviewed 3 floor plans and 12 reference images. Suitable as proposed spatial references, not final artwork. Culture venue stage positions are indicated in plan, not detailed in rendered stage; stair/railing and character sightlines, actual blocking, physical measurements, and full storyboard/source art continuity not independently verified. Cafe and interview room are partial scene-specific layouts; unresolved doors and connections remain proposals. Owner review pending. No episode changes or publication."
     }
   ],
   "next": "PF-013B private review. Preserve PF-013A approvals. Episode artwork held. PF-012 separate.",
