@@ -206,9 +206,28 @@
       "scope": "Audit public repository for potentially confidential later-episode references and premature identity labels; identify exact paths, refs, history and exposure; propose least disruptive containment without reproducing sensitive text.",
       "result": "Known reported document independently found with identical blob in three existing branches; no deletion, history rewrite, visibility or deployment changes. A further reported production-list metadata exposure was independently confirmed at the reported branch. Detailed content withheld from public management records.",
       "limitations": "Full scope and identity-label report not independently verified; history rewrite cannot guarantee removal of previously downloaded copies."
+    },
+    {
+      "id": "PF-011A",
+      "status": "reviewed_with_limitations",
+      "scope": "Independent reconstruction of essential preproduction inventory; not a verified optimization of original 88 rows",
+      "result": "Private ZIP 11 files; 61 reconstructed entries, 20 essential candidates, 11 deferred, 17 immediate reuse, 12 verify, 1 correction candidate.",
+      "limitations": "Original 88-row matrix unavailable; no visual QA; owner approvals override candidate classifications; no numerical reduction claim against original inventory."
+    },
+    {
+      "id": "PF-013A",
+      "status": "ready_for_user_dispatch",
+      "scope": "Prepare priority background references only: B11, B10, B06, B16; reuse approved artwork, no episode redraw.",
+      "depends_on": [
+        "PF-011A",
+        "EP02-REF-01"
+      ],
+      "acceptance": "Inspect all relevant existing reference artwork and approved private sources; fixed spatial plans, reference views and relative scale guide; existing home layout sketch only; clearly mark unresolved door/seat/architecture details; preserve approved designs and all existing art; private review files.",
+      "approval": "Owner authorized preparation; individual reference sheets require approval. No artwork production resumption.",
+      "limitations": "Unresolved details must not be invented as canon; actual dispatch requires user to provide prompt to worker."
     }
   ],
-  "next": "PF-011 private deliverable review and reuse-first asset planning; PF-012 security review; bulk artwork on hold",
+  "next": "PF-013A priority background preparation; bulk episode artwork held; PF-012 separate",
   "waiting_for": [
     "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
     "Other candidates final approval remains pending",
