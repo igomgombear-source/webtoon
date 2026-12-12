@@ -950,10 +950,15 @@
     "rule": "2026-12-13 owner approved remaining submitted PF-013A v01 reference geometry for B06 and B16 and relative scale guide SC-01. Prior B10 v03 and B11 v01 approvals remain. Scope is submitted reference geometry only; unresolved incidental details and unseen spaces are not canon. Unproduced locations not approved. No episode redraw, publication or deployment authorized."
   },
   "private_review_PF_013B": {
-    "status": "director_reviewed_geometry_owner_approval_pending",
+    "status": "owner approved spatial references; B28 equipment correction pending final acceptance",
     "verification": "PF-013B_Private_v01.zip SHA256 d003e4d832ea538862d425f2806050cc272027adff5032e4fc9c9f475cfd69b8. 34 entries CRC and byte readback passed. 3 plans, 12 view files, 11 PDF pages rendered. Prior approved archive hashes preserved.",
     "limitations": "Proposed geometry only. Initial occlusion adjusted. Static overlap and limited sightlines checked. Full blocking and dynamic clearance pending. No episode changes.",
     "director_review": "2026-12-13 PF-013B director received private ZIP; SHA256 matches worker receipt, 34 ZIP entries CRC passed and SHA256SUMS checked. Visually reviewed 3 floor plans and 12 reference images. Suitable as proposed spatial references, not final artwork. Culture venue stage positions are indicated in plan, not detailed in rendered stage; stair/railing and character sightlines, actual blocking, physical measurements, and full storyboard/source art continuity not independently verified. Cafe and interview room are partial scene-specific layouts; unresolved doors and connections remain proposals. Owner review pending. No episode changes or publication."
   },
-  "B28_v02": "PF-013B_B28_v02.zip e1b57359936609130918352af84e57a2a90cb3ead35976cddd39d4ac49472859. B28 room approved. Keyboard, mouse and rear-integrated PC added for review. Geometry, cameras and originals preserved. Static clearance and ZIP CRC/readback passed. Hardware implementation unmeasured."
+  "B28_v02": "PF-013B_B28_v02.zip e1b57359936609130918352af84e57a2a90cb3ead35976cddd39d4ac49472859. B28 room approved. Keyboard, mouse and rear-integrated PC added for review. Geometry, cameras and originals preserved. Static clearance and ZIP CRC/readback passed. Hardware implementation unmeasured.",
+  "private_review_PF_013B_B28_v02": {
+    "date": "2026-12-13",
+    "status": "director review passed; equipment configuration owner acceptance pending",
+    "verification": "Owner approved all three PF-013B v01 spatial references, with B28 computer equipment correction requested. Private B28 v02 ZIP received (SHA256 e1b57359936609130918352af84e57a2a90cb3ead35976cddd39d4ac49472859; seven entries CRC passed). Director inspected plan and three views; old 37 interior geometry boxes identical prefix, entrance geometry, P1 image and all camera records unchanged. Added all-in-one PC rear housing/vents, keyboard and mouse. Equipment choice is a worker proposal pending owner acceptance; exact hardware, wiring, real clearance and full rotation not independently verified. All seven background spatial references approved; B28 equipment detail acceptance pending. No episode edits or publication."
+  }
 }
