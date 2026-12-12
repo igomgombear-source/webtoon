@@ -259,6 +259,11 @@
       "limitations": "Proposed geometry only. Initial occlusion adjusted. Static overlap and limited sightlines checked. Full blocking and dynamic clearance pending. No episode changes.",
       "verification": "PF-013B_Private_v01.zip SHA256 d003e4d832ea538862d425f2806050cc272027adff5032e4fc9c9f475cfd69b8. 34 entries CRC and byte readback passed. 3 plans, 12 view files, 11 PDF pages rendered. Prior approved archive hashes preserved.",
       "director_review": "2026-12-13 PF-013B director received private ZIP; SHA256 matches worker receipt, 34 ZIP entries CRC passed and SHA256SUMS checked. Visually reviewed 3 floor plans and 12 reference images. Suitable as proposed spatial references, not final artwork. Culture venue stage positions are indicated in plan, not detailed in rendered stage; stair/railing and character sightlines, actual blocking, physical measurements, and full storyboard/source art continuity not independently verified. Cafe and interview room are partial scene-specific layouts; unresolved doors and connections remain proposals. Owner review pending. No episode changes or publication."
+    },
+    {
+      "id": "PF-013B-B28-v02",
+      "status": "submitted_for_review",
+      "result": "PF-013B_B28_v02.zip e1b57359936609130918352af84e57a2a90cb3ead35976cddd39d4ac49472859. B28 room approved. Keyboard, mouse and rear-integrated PC added for review. Geometry, cameras and originals preserved. Static clearance and ZIP CRC/readback passed. Hardware implementation unmeasured."
     }
   ],
   "next": "PF-013B private review. Preserve PF-013A approvals. Episode artwork held. PF-012 separate.",
