@@ -176,3 +176,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 
 - 2026-12-13 owner approved B28 v02 all-in-one PC configuration, keyboard and mouse. Seven essential spatial reference packages now approved; geometry references only, not final webtoon art. Preserve previous versions. No episode edits or release authorized.
 - PF-014: remaining essential non-background references queued, reuse-first and source-linked. Actual dispatch and production pending. File delivery required; no episode artwork or publication.
+
+- 2026-12-13 / PF-014 / Private review submitted. PF-014_Private_v01.zip SHA256 8ffe8b3cc5d797f251e11699916d057278aa215445dd68eb029088ebde71b8f8. ZIP CRC and byte comparison passed for 77 entries. 34 reuse hashes, 36 SVG parses and renders, 12 PDF pages, 22 legacy screen groups checked. All approved geometry preserved. Owner review pending for proposals and D4/D5. Legacy label lookup returned 404. Browser launch failed, mobile overlay verification outstanding. No episode edits or release.
