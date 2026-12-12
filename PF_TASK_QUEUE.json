@@ -9,7 +9,8 @@
     "parallel_overlapping_files": false,
     "approved_asset_replacement_requires_user": true,
     "official_deploy_requires_user": true,
-    "studio_new_development_paused": true
+    "studio_new_development_paused": true,
+    "location_continuity": "B10 clear usable board, B11 no teaching board. After owner approval, exact approved B10/B11 model sheets required across all episodes. Compare fixed landmarks per panel and adjacent cuts. No unresolved architecture inferred."
   },
   "tasks": [
     {
@@ -129,22 +130,26 @@
     },
     {
       "id": "EP02-003R",
-      "status": "ready_for_dispatch",
-      "owner": "existing artwork session; High recommended, actual setting unverified",
+      "status": "private_proposal_ready_source_verification_pending",
+      "owner": "Work / Codex, configuration unverified",
       "depends_on": [
         "EP02-003"
       ],
       "scope": "Audit cuts 006–014 for B10/B11 background continuity; establish reference-based canonical location sheets before revising affected drafts only",
       "acceptance": "Existing reference evidence, private floor plans and angle sheets, explicit user approval of unresolved geometry before revised art; comparison of fixed landmarks across cuts; v01 preserved; no unrelated changes; verify both user-specified constraints in each relevant view and affected panel",
       "approval": "pending",
-      "limitations": "User-reported defect confirmed as feedback; director has not independently inspected batch pixels; exact defective panels and reference conflicts not yet verified",
+      "limitations": "Original private photo pixels unverified. Prior photo analysis and authorized desk reference used. Metrics, door operation and unassigned furniture remain provisional. No measured construction clearance, no art changes.",
       "user_constraints": [
         "B11 staff room: no classroom chalkboard; preserve existing administrative whiteboard only if supported by approved references, not as a teaching chalkboard.",
         "B10 music room: no furniture obstructing the chalkboard; preserve a clear, usable writing surface and verify placement from all relevant angles."
-      ]
+      ],
+      "result": "PF_APPROVAL_LEDGER.json private_review_EP02_003R @ bd173cb1",
+      "verification": "139 source files and 20 additional local images screened at contact size. 12 v01 files visually audited and hash matched. Two plans, eight cameras, sixteen lighting views derived from two shared geometry models. Static clearance checks and 3395 B10 surface samples per view passed in six views. No B11 teaching board. Both private file receipts checked.",
+      "errors": "Original photo transfer DNS failure and signed-out preview. Original photo comparison outstanding.",
+      "next": "Compare two private desk photos, resolve owner decisions on both sheets and affected list. Keep production on hold until explicit approval. Then require approved versions for all future episodes and new version files only."
     }
   ],
-  "next": "EP02-003R",
+  "next": "EP02-003R private photo comparison and owner review",
   "waiting_for": [
     "Canonical location sheet review and user approval before affected artwork revision",
     "EP02-002 individual final review",
