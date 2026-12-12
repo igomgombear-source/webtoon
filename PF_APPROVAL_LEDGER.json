@@ -488,7 +488,7 @@
   ],
   "private_review_EP02_002": {
     "date": "2026-12-12",
-    "status": "pending_director_and_user",
+    "status": "style_accepted_final_art_pending",
     "location": "Private Library, exact filenames only; no public assets",
     "art_only": [
       {
@@ -496,22 +496,30 @@
         "sha256": "028997984A9D8E497E1F4190F794ED65DCF49D85437268225EBD90CD20F568FE",
         "size": "1080x1350",
         "layout": "W100",
-        "approval": "pending"
+        "approval": "pending",
+        "style_approval": "accepted"
       },
       {
         "file": "ep02-003-pilot-v01-DRAFT.webp",
         "sha256": "C1244EFAE3460942264BA98EC0FDE2807F45C345841B130F829C8D1758647B17",
         "size": "1080x540",
         "layout": "W100",
-        "approval": "pending"
+        "approval": "pending",
+        "style_approval": "accepted"
       },
       {
         "file": "ep02-004-pilot-v01-DRAFT.webp",
         "sha256": "7C30638D2FFA4D242FACBB09B4CC08B30800F89A4BE1F42A9D9BDFC8715566E8",
         "size": "1080x1350",
         "layout": "W80R",
-        "approval": "pending"
+        "approval": "pending",
+        "style_approval": "accepted"
       }
-    ]
+    ],
+    "style_review": {
+      "date": "2026-12-12",
+      "user_evidence": "모두 기존 화풍과 동일해.",
+      "decision": "style accepted; continuation authorized; final individual artwork approval not inferred"
+    }
   }
 }
