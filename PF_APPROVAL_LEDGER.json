@@ -653,7 +653,7 @@
       "B10",
       "B11"
     ],
-    "status": "owner_decisions_active_candidates_pending",
+    "status": "targeted_revision_required",
     "approval": "All episodes including relevant existing arrivals: mandatory owner-supplied B06 photo, B10 approved v02 unchanged with fully accessible chalkboard, B11 2x2 islands (two desks facing two), no classroom chalkboard, existing administrative board only. Use private v03 sheets. Compare adjacent views. No unsupported geometry.",
     "approved_version_mandatory_for_future_episodes": true,
     "revision_authorized": "Private candidates only. No approved asset replacement.",
@@ -801,6 +801,18 @@
         "version": "v02",
         "private_reference_check": "Both owner-supplied photographs visually reviewed. No original images included."
       }
-    ]
+    ],
+    "director_owner_review": {
+      "date": "2026-12-12",
+      "owner_decisions": [
+        "EP02 007, 009, 013 require revision",
+        "B11 has four distinct four-seat islands (16 seats total), each two facing two; Seungmin seat adjacent to entrance wall."
+      ],
+      "director_findings": [
+        "Reviewed actual 007,009,013 previews and v03 reference sheet. 007 shows 6 desks in two single-file columns; v03 room model illustrates wider desk banks and explicitly leaves exact count unresolved. No approved desk count or real dimensions verified. 007 figure scale/depth visually inconsistent; no verified numeric Seungmin height in cast.js. Exact generation cause cannot be established.",
+        "009/013 show successive rows with incomplete visibility of opposed seats; v03 verification covers only two example islands, not four. Door-wall seat relationship not demonstrated."
+      ],
+      "status": "three requested revisions pending; remaining candidates not automatically approved"
+    }
   }
 }
