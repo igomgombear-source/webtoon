@@ -9,7 +9,7 @@
     "review_candidate_does_not_authorize_integration": true,
     "publication_requires_separate_approval": true,
     "unknown_is_not_approval": true,
-    "location_continuity": "PF_EP01_CONTINUITY_v04.html @ b872a1fc489535dbc0e8723f9799460a6a38c09d mandatory throughout EP02 and future work alongside private sheets. Latest owner decisions override conflicting artwork and old example counts. B06 owner photo required. B10 v02 architecture retained, clear board, 7 rows of 3 single seats (21 desks and chairs). B11 four opposed four-seat islands in 2x2, admin whiteboard only. S lower-left of lower-left island by entrance wall, H immediately right in plan. No inferred height or new architecture."
+    "location_continuity": "PF_EP01_CONTINUITY_v04.html @ b872a1fc489535dbc0e8723f9799460a6a38c09d mandatory throughout EP02 and future work alongside private sheets. Latest owner decisions override conflicting artwork and old example counts. B06 owner photo required. B10 v02 architecture retained, clear board, v03 three paired columns x five rows (30 desks, 30 chairs, two aisles). B11 four opposed four-seat islands in 2x2, admin whiteboard only. S lower-left of lower-left island by entrance wall, H immediately right in plan. No inferred height or new architecture."
   },
   "candidates": [
     {
@@ -918,6 +918,7 @@
   "owner_B10_v03": {
     "date": "2026-12-13",
     "rule": "2026-12-13 owner B10 override: three columns of paired individual desks, five rows per column, exactly 30 desks and 30 chairs (2×5×3), two longitudinal aisles. Supersedes v02 21-seat arrangement and earlier seating rules. Preserve B11 and other locations, fixed B10 architecture/fixtures and unobstructed chalkboard. B10 v03 preparation only, final visual approval pending. Actual revision not yet produced.",
-    "status": "owner layout confirmed; revised asset pending"
+    "status": "owner layout confirmed; asset submitted for visual approval",
+    "verification": "PF-013A_B10_v03.zip SHA256 e9a188bde828ba02e3a48c00dd372df812c51dfca3ced1461412eb9855d2e329. 32 entries CRC and readback passed. 152 fixed elements and 6 cameras preserved, 14 projections, 19270 board rays clear. Static circulation verified, dynamic clearance untested."
   }
 }
