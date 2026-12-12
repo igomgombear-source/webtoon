@@ -914,5 +914,10 @@
     "owner_rule": "B10 three columns × seven rows, exactly 21 desks and chairs; supersedes paired 20-seat rule. B11 unchanged.",
     "status": "director geometry review passed, final owner visual acceptance pending",
     "verification": "B10 v02: owner superseded prior 20-seat paired layout with three columns of seven, 21 desks and 21 chairs, center occupied; retain all other locations, fixed fixtures and unobstructed board. Private ZIP received, CRC and manifest hashes verified; director inspected floor plan and six daytime views, geometry compared to v01 (152 initial fixed boxes identical, fixture list and six numeric camera poses identical; 21 seat records, seven per column). Dynamic circulation, physical dimensions, lighting variants and board-ray calculation not independently verified. Final v02 owner visual acceptance pending; no episode edits or release."
+  },
+  "owner_B10_v03": {
+    "date": "2026-12-13",
+    "rule": "2026-12-13 owner B10 override: three columns of paired individual desks, five rows per column, exactly 30 desks and 30 chairs (2×5×3), two longitudinal aisles. Supersedes v02 21-seat arrangement and earlier seating rules. Preserve B11 and other locations, fixed B10 architecture/fixtures and unobstructed chalkboard. B10 v03 preparation only, final visual approval pending. Actual revision not yet produced.",
+    "status": "owner layout confirmed; revised asset pending"
   }
 }
