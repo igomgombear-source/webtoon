@@ -638,7 +638,11 @@
     "user_review": {
       "date": "2026-12-12",
       "issue": "User reports inconsistent music room and staff room backgrounds between cuts.",
-      "decision": "hold affected panels; preserve v01; individual approval pending; exact affected files to be determined by comparative review"
+      "decision": "hold affected panels; preserve v01; individual approval pending; exact affected files to be determined by comparative review",
+      "additional_issues": [
+        "Staff room must not contain a teaching chalkboard.",
+        "Music room furniture obscures approximately half the chalkboard in the user's review; revise layout to keep writing surface unobstructed."
+      ]
     }
   }
 }
