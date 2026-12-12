@@ -872,5 +872,15 @@
       "Door mechanism and exact dimensions unresolved. Dynamic circulation and final drawn perspective require shot QA.",
       "No revised artwork, candidate substitution, merge or publication authorized."
     ]
+  },
+  "preproduction_reuse_decision": {
+    "date": "2026-12-13",
+    "authority": "owner confirmed",
+    "rules": [
+      "No mandatory numerical height for Seungmin; use approved EP01 appearance and relative body proportions as references.",
+      "Preserve existing approved designs and artwork; do not redraw EP01 as a whole.",
+      "Create genuinely missing assets only; targeted corrections require owner authorization."
+    ],
+    "status": "active; individual asset approvals and independent audit pending"
   }
 }
