@@ -173,8 +173,8 @@
     },
     {
       "id": "PF-011",
-      "status": "partial_blocked_pending_private_source_transfer",
-      "owner": "unassigned",
+      "status": "partial_cut_level_audit_pending",
+      "owner": "existing story audit session",
       "scope": "Inventory remaining pre-production assets across all approved upcoming episodes, reuse approved assets and resolve missing model sheets before new bulk artwork",
       "depends_on": [
         "PF-007",
@@ -182,9 +182,9 @@
       ],
       "acceptance": "Complete private asset requirements matrix and evidence-linked approval gates; no duplicate design or unpublished content on public GitHub",
       "approval": "user adopted pre-production-first approach; individual asset approvals pending",
-      "result": "Worker reported EP01 inventory only (43 assets). EP02–06 source access unavailable; private MD/CSV remain in worker scratchpad, not independently reviewed.",
-      "verification": "Director located five private storyboard files, packaged unmodified byte-identical originals in a private attachment. EP02 internal DRAFT header conflicts with approved filename; use latest approval records and flag conflict.",
-      "next": "User attaches private source archive to existing worker session and resumes inventory; preserve prior work."
+      "result": "Worker reports expanded private inventory: 78 rows (A7/V24/C6/M41; P0 9/P1 21/P2 32/P3 16). Source transfer resolved. Counts provisional: preparation sections read; later episode cut bodies not exhaustively audited.",
+      "verification": "Director received worker report only. Scratchpad MD/CSV not available in current Library search. Independent file validation pending.",
+      "next": "Complete full cut-level audit across all episodes, hidden panels and reuse references; reconcile evidence and counts; deliver private downloadable MD/CSV and decision register; do not produce artwork."
     },
     {
       "id": "EP02-REF-01",
@@ -199,14 +199,14 @@
     },
     {
       "id": "PF-012",
-      "status": "security_review_pending",
+      "status": "priority_security_review_pending",
       "owner": "director; remediation requires owner approval",
       "scope": "Audit public repository for potentially confidential later-episode references and premature identity labels; identify exact paths, refs, history and exposure; propose least disruptive containment without reproducing sensitive text.",
-      "result": "Known reported document independently found with identical blob in three existing branches; no deletion, history rewrite, visibility or deployment changes.",
+      "result": "Known reported document independently found with identical blob in three existing branches; no deletion, history rewrite, visibility or deployment changes. A further reported production-list metadata exposure was independently confirmed at the reported branch. Detailed content withheld from public management records.",
       "limitations": "Full scope and identity-label report not independently verified; history rewrite cannot guarantee removal of previously downloaded copies."
     }
   ],
-  "next": "PF-011 private source transfer and completion; PF-012 security audit; artwork remains on hold",
+  "next": "PF-011 exhaustive cut-level inventory; independent PF-012 security review and owner-approved remediation; no new artwork",
   "waiting_for": [
     "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
     "Other candidates final approval remains pending",
