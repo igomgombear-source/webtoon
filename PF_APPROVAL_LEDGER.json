@@ -9,7 +9,7 @@
     "review_candidate_does_not_authorize_integration": true,
     "publication_requires_separate_approval": true,
     "unknown_is_not_approval": true,
-    "location_continuity": "PF_EP01_CONTINUITY_v04.html @ b872a1fc489535dbc0e8723f9799460a6a38c09d mandatory throughout EP02 and future work alongside private sheets. Latest owner decisions override conflicting artwork and old example counts. B06 owner photo required. B10 v02 architecture retained, unobstructed board, >=20 paired student desks with matching chairs, two pairs per row across central aisle, >=5 rows. B11 four opposed four-seat islands in 2x2, admin whiteboard only. S lower-left of lower-left island by entrance wall, H immediately right in plan. No inferred height or new architecture."
+    "location_continuity": "PF_EP01_CONTINUITY_v04.html @ b872a1fc489535dbc0e8723f9799460a6a38c09d mandatory throughout EP02 and future work alongside private sheets. Latest owner decisions override conflicting artwork and old example counts. B06 owner photo required. B10 v02 architecture retained, clear board, 7 rows of 3 single seats (21 desks and chairs). B11 four opposed four-seat islands in 2x2, admin whiteboard only. S lower-left of lower-left island by entrance wall, H immediately right in plan. No inferred height or new architecture."
   },
   "candidates": [
     {
@@ -900,5 +900,9 @@
     "verification": "119 baseline WebPs and 7 additional comparisons visually surveyed and matched against v03 source hashes. Location collections 3/4/33/28 including contextual inserts. 16 interiors camera setups, 38 lighting projections, 20+20 student furniture, 16 office seats, 19270 board rays clear. Exterior vector geometry matched. 13 PDF pages rendered, static paths checked, ZIP 171 entries passed CRC and readback.",
     "limitations": "Illustrative geometry only. Door, unassigned seats, equipment, storage, gate and home links unresolved. Local browser binary absent, interaction untested. Legacy prop and phone UI path misses outside required background set. Private QA log inside archive.",
     "status": "pending director review and explicit owner approval. Existing owner constraints active. No episode edits or release."
+  },
+  "private_review_B10_v02": {
+    "decision": "PF-013A B10 v02 · 2026-12-13 · Owner supersedes paired seating with 7 rows of 3 (left, center, right), 21 desks and 21 chairs. B10 only. Private review pending. No episode changes.",
+    "verification": "PF-013A_B10_v02.zip SHA256 f2f601cc356dfdcc3c1b5a5b6a270e4ee06e552b49ce5c525ade7994061c2f3e. 32 ZIP entries verified. 6 cameras, 14 projections, 19270 board samples clear. Static proxy only. Dynamic clearance unverified."
   }
 }
