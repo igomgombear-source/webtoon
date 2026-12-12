@@ -524,7 +524,7 @@
   },
   "private_review_EP02_003": {
     "date": "2026-12-12",
-    "status": "revision_required_spatial_continuity",
+    "status": "v01_preserved_see_private_review_EP02_003R_v03",
     "location": "Private project folder only",
     "art_only": [
       {
@@ -647,46 +647,98 @@
   },
   "private_review_EP02_003R": {
     "date": "2026-12-12",
-    "status": "owner_review_pending",
+    "version": "v03",
     "locations": [
+      "B06",
       "B10",
       "B11"
     ],
+    "status": "owner_decisions_active_candidates_pending",
+    "approval": "All episodes including relevant existing arrivals: mandatory owner-supplied B06 photo, B10 approved v02 unchanged with fully accessible chalkboard, B11 2x2 islands (two desks facing two), no classroom chalkboard, existing administrative board only. Use private v03 sheets. Compare adjacent views. No unsupported geometry.",
+    "approved_version_mandatory_for_future_episodes": true,
+    "revision_authorized": "Private candidates only. No approved asset replacement.",
     "private_records": [
       {
-        "file": "EP02-003R-B10-B11-v02.html",
-        "bytes": 5645940,
-        "sha256": "DA9E8DF0260A6FD967E9643607D836EBC3B04AF3097BD3BE5D2008A5940D297D"
+        "file": "EP02-003R-B06-B10-B11-v03.html",
+        "bytes": 22129031,
+        "sha256": "AFADD4625A62AE758734C8C6B172E69112ADD5F2CADEDFEAC769737863CBE073"
       },
       {
-        "file": "EP02-003R-spatial-audit-v02.json",
-        "bytes": 180350,
-        "sha256": "0A91D13DB7AC6DFA5FCD9BD2A931B2B84ED5E08791AFA166369FAD619FC7F39A"
+        "file": "EP02-003R-spatial-audit-v03.json",
+        "bytes": 189724,
+        "sha256": "A3902FF9A54AB05572BB68E0FBCDB9807D32086E1AE466B02DAE4DCBD8FB2AAB"
       }
     ],
-    "proposed_revision": [
-      "006",
-      "007",
-      "009",
-      "010",
-      "011a",
-      "012",
-      "013"
-    ],
-    "conditional_revision": [
-      "011c"
-    ],
-    "verify_before_retaining": [
-      "008-base",
-      "011b",
-      "014"
+    "private_candidates": [
+      {
+        "file": "ep01-008-v02-DRAFT.webp",
+        "bytes": 1047024,
+        "sha256": "6B0B3A5CABC71DB63FEE96D878700F1C20F557D7BC26B2BF7D19357C3207FC79"
+      },
+      {
+        "file": "ep01-019c-v02-DRAFT.webp",
+        "bytes": 1971476,
+        "sha256": "F88AAE0C18ECEEA782AD82FCA3A9DCE629EC60162DA0A1B0DC48E574023FBE65"
+      },
+      {
+        "file": "ep02-005-v02-DRAFT.webp",
+        "bytes": 947782,
+        "sha256": "E46D482122157E519B13C6752463C812A7A25DE2C03F034780D194BF497DAEE2"
+      },
+      {
+        "file": "ep02-006-v02-DRAFT.webp",
+        "bytes": 1264312,
+        "sha256": "E8C39BB440DF4EF1552B00CBBB8DD2CEE6E5048C80DD9996A5463E29C19BF5F6"
+      },
+      {
+        "file": "ep02-007-v02-DRAFT.webp",
+        "bytes": 616198,
+        "sha256": "2A0E467DCB04C116293C25454A8C481277FE566C6B7E0B65E84ADC4D0D94997E"
+      },
+      {
+        "file": "ep02-009-v02-DRAFT.webp",
+        "bytes": 626056,
+        "sha256": "B525C137A0D41CBC7D84A6454200EBE4D6A4B341CACA9899FD7C85BE4BF7613A"
+      },
+      {
+        "file": "ep02-010-v02-DRAFT.webp",
+        "bytes": 728336,
+        "sha256": "6D22FE4DFBD4D195740B656A158B9E0719D8BDEBF2600E751A2EE53B20A8FB4D"
+      },
+      {
+        "file": "ep02-011a-v02-DRAFT.webp",
+        "bytes": 978230,
+        "sha256": "706D72981C0A1F465C47DDA76B591087E63348941CB704C8676AD81D0E53470F"
+      },
+      {
+        "file": "ep02-011b-v02-DRAFT.webp",
+        "bytes": 972414,
+        "sha256": "8080EEEA03267353D83C4D210D1DC793AA6ECA9374AEAC944798CE89C0CA5509"
+      },
+      {
+        "file": "ep02-011c-v02-DRAFT.webp",
+        "bytes": 1106556,
+        "sha256": "CD4A9E9DCCE15D033B2348B1E0EEF65817DFACD17DFF8AAD5C9F94BE7D079CE1"
+      },
+      {
+        "file": "ep02-012-v02-DRAFT.webp",
+        "bytes": 1400470,
+        "sha256": "61D4FFBC15E193069F9F395B1F092177C9D0968CE2F7995F5017758505ECB3CB"
+      },
+      {
+        "file": "ep02-013-v02-DRAFT.webp",
+        "bytes": 683766,
+        "sha256": "DF99B8D2C4B82EAA36D170E41BC0000093653749F1461F3DB07585F329BFF81B"
+      }
     ],
     "preserve": [
-      "008-inset"
+      "EP02 008-base",
+      "EP02 008-inset",
+      "EP02 014",
+      "all earlier versions"
     ],
-    "approval": "pending",
-    "revision_authorized": false,
-    "approved_version_mandatory_for_future_episodes": true,
+    "verification": "Verified 14 private storage receipts and byte counts, 12 WebP decodes and source dimensions, 13 previous EP02 hashes and 139 baseline files, 65 embedded previews, 2 plans, 9 cameras, 18 day/night projections. B10 model identical to v02, 3395/3395 board samples clear per view. B11 eight seats checked across two example islands. Static footprint and circulation checks passed. Visual comparisons at review size.",
+    "limitations": "No measured dimensions or unconfirmed architecture. Individual drafts pending director review, including small equipment, grid margins, line details and conditional 011c. EP01 019c continuity alternate only. No integration or deployment.",
     "previous_versions": [
       {
         "version": "v01",
@@ -703,9 +755,52 @@
           }
         ],
         "status": "proposed_photo_check_and_owner_approval_pending"
+      },
+      {
+        "date": "2026-12-12",
+        "status": "owner_review_pending",
+        "locations": [
+          "B10",
+          "B11"
+        ],
+        "private_records": [
+          {
+            "file": "EP02-003R-B10-B11-v02.html",
+            "bytes": 5645940,
+            "sha256": "DA9E8DF0260A6FD967E9643607D836EBC3B04AF3097BD3BE5D2008A5940D297D"
+          },
+          {
+            "file": "EP02-003R-spatial-audit-v02.json",
+            "bytes": 180350,
+            "sha256": "0A91D13DB7AC6DFA5FCD9BD2A931B2B84ED5E08791AFA166369FAD619FC7F39A"
+          }
+        ],
+        "proposed_revision": [
+          "006",
+          "007",
+          "009",
+          "010",
+          "011a",
+          "012",
+          "013"
+        ],
+        "conditional_revision": [
+          "011c"
+        ],
+        "verify_before_retaining": [
+          "008-base",
+          "011b",
+          "014"
+        ],
+        "preserve": [
+          "008-inset"
+        ],
+        "approval": "pending",
+        "revision_authorized": false,
+        "approved_version_mandatory_for_future_episodes": true,
+        "version": "v02",
+        "private_reference_check": "Both owner-supplied photographs visually reviewed. No original images included."
       }
-    ],
-    "version": "v02",
-    "private_reference_check": "Both owner-supplied photographs visually reviewed. No original images included."
+    ]
   }
 }
