@@ -216,7 +216,7 @@
     },
     {
       "id": "PF-013A",
-      "status": "director_reviewed_geometry_owner_approval_pending",
+      "status": "director_reviewed_B10_v02_owner_visual_acceptance_pending",
       "scope": "Prepare priority background references only: B11, B10, B06, B16; reuse approved artwork, no episode redraw.",
       "depends_on": [
         "PF-011A",
@@ -228,7 +228,8 @@
       "owner": "Work / Codex",
       "result": "PF-013A_Private_v01.zip",
       "verification": "119 baseline WebPs and 7 additional comparisons visually surveyed and matched against v03 source hashes. Location collections 3/4/33/28 including contextual inserts. 16 interiors camera setups, 38 lighting projections, 20+20 student furniture, 16 office seats, 19270 board rays clear. Exterior vector geometry matched. 13 PDF pages rendered, static paths checked, ZIP 171 entries passed CRC and readback.",
-      "director_review": "Private archive received; SHA256 matches receipt and ZIP CRC passed. Director visually inspected five plan/scale images and 17 daytime views via contact sheet. Geometry reference only, not final rendered webtoon art; home partial layout. Full source-art continuity, all lighting variants, browser interaction and final style not independently verified. No owner approval or episode edits."
+      "director_review": "Private archive received; SHA256 matches receipt and ZIP CRC passed. Director visually inspected five plan/scale images and 17 daytime views via contact sheet. Geometry reference only, not final rendered webtoon art; home partial layout. Full source-art continuity, all lighting variants, browser interaction and final style not independently verified. No owner approval or episode edits.",
+      "B10_revision": "B10 v02: owner superseded prior 20-seat paired layout with three columns of seven, 21 desks and 21 chairs, center occupied; retain all other locations, fixed fixtures and unobstructed board. Private ZIP received, CRC and manifest hashes verified; director inspected floor plan and six daytime views, geometry compared to v01 (152 initial fixed boxes identical, fixture list and six numeric camera poses identical; 21 seat records, seven per column). Dynamic circulation, physical dimensions, lighting variants and board-ray calculation not independently verified. Final v02 owner visual acceptance pending; no episode edits or release."
     },
     {
       "id": "PF-013A-B10-v02",
