@@ -269,7 +269,7 @@
     },
     {
       "id": "PF-014",
-      "status": "submitted_for_review",
+      "status": "director_reviewed_reference_proposals_owner_approval_pending",
       "scope": "Consolidate remaining essential non-background production references, reuse-first: verify already approved cast and costumes, prepare only storyboard-required missing costume states, recurring evidence/props, reusable digital UI components. No character redesign. No ordinary props or incidental vehicles.",
       "depends_on": [
         "PF-011A",
@@ -279,7 +279,8 @@
       "acceptance": "Private downloadable ZIP of actual needed references and reuse manifest; distinguish proposals and approvals; verify against approved storyboard and existing assets. No bulk artwork or publishing.",
       "approval": "Preparation authorized; genuinely new assets require owner review.",
       "limitations": "Owner review pending for proposals and D4/D5. Legacy label lookup returned 404. Browser launch failed, mobile overlay verification outstanding. No episode edits or release.",
-      "verification": "PF-014_Private_v01.zip SHA256 8ffe8b3cc5d797f251e11699916d057278aa215445dd68eb029088ebde71b8f8. ZIP CRC and byte comparison passed for 77 entries. 34 reuse hashes, 36 SVG parses and renders, 12 PDF pages, 22 legacy screen groups checked. All approved geometry preserved."
+      "verification": "PF-014_Private_v01.zip SHA256 8ffe8b3cc5d797f251e11699916d057278aa215445dd68eb029088ebde71b8f8. ZIP CRC and byte comparison passed for 77 entries. 34 reuse hashes, 36 SVG parses and renders, 12 PDF pages, 22 legacy screen groups checked. All approved geometry preserved.",
+      "director_review": "PF-014 private ZIP received; SHA256 8ffe8b3cc5d797f251e11699916d057278aa215445dd68eb029088ebde71b8f8, 77 entries CRC passed, 76 manifest hashes and 34 reuse CSV hashes independently verified, 36 SVG XML parsed, 12 PDF pages rendered and visually inspected. Existing assets: 7 data flags not individual approval, 21 linked references, 2 model candidates, 4 implementation files. New costume/prop/UI references are proposals. Existing approved character appearances and seven backgrounds preserved per worker report. Remaining: verify two character references before any new design, costume/prop/UI owner acceptance; missing legacy label source; browser/mobile compositing, final fonts and per-cut perspective unverified. Independent full storyboard comparison and prior archive byte comparison not performed. No episode edits or publication authorized."
     }
   ],
   "next": "PF-014 private review. Preserve approved geometry. Episode artwork held. PF-012 separate.",
