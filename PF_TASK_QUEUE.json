@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "canonical_repository": "igomgombear-source/webtoon",
   "management_branch": "pf-handoff",
   "approval_ledger": "PF_APPROVAL_LEDGER.json",
@@ -216,19 +216,23 @@
     },
     {
       "id": "PF-013A",
-      "status": "ready_for_user_dispatch",
+      "status": "submitted_for_review",
       "scope": "Prepare priority background references only: B11, B10, B06, B16; reuse approved artwork, no episode redraw.",
       "depends_on": [
         "PF-011A",
         "EP02-REF-01"
       ],
       "acceptance": "Inspect all relevant existing reference artwork and approved private sources; fixed spatial plans, reference views and relative scale guide; existing home layout sketch only; clearly mark unresolved door/seat/architecture details; preserve approved designs and all existing art; private review files.",
-      "approval": "Owner authorized preparation; individual reference sheets require approval. No artwork production resumption.",
-      "limitations": "Unresolved details must not be invented as canon; actual dispatch requires user to provide prompt to worker."
+      "approval": "Preparation only. Director review and owner approval pending.",
+      "limitations": "Illustrative geometry only. Door, unassigned seats, equipment, storage, gate and home links unresolved. Local browser binary absent, interaction untested. Legacy prop and phone UI path misses outside required background set. Private QA log inside archive.",
+      "owner": "Work / Codex",
+      "result": "PF-013A_Private_v01.zip",
+      "verification": "119 baseline WebPs and 7 additional comparisons visually surveyed and matched against v03 source hashes. Location collections 3/4/33/28 including contextual inserts. 16 interiors camera setups, 38 lighting projections, 20+20 student furniture, 16 office seats, 19270 board rays clear. Exterior vector geometry matched. 13 PDF pages rendered, static paths checked, ZIP 171 entries passed CRC and readback."
     }
   ],
-  "next": "PF-013A priority background preparation; bulk episode artwork held; PF-012 separate",
+  "next": "PF-013A private review and owner decisions. Episode artwork held. PF-012 separate.",
   "waiting_for": [
+    "PF-013A background and scale sheets review, D1–D3 and remaining spatial decisions",
     "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
     "Other candidates final approval remains pending",
     "Studio recovery paused"
