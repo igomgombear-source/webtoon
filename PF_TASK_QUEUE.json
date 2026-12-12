@@ -184,8 +184,9 @@
       "approval": "user adopted pre-production-first approach; individual asset approvals pending",
       "result": "Worker reports full 574/574 managed-cut coverage and 88 inventory rows (A6/V30/C3/M49; P0 7/P1 21/P2 37/P3 23). Earlier inventory superseded. Four private deliverables and separate PF-012 intake reported.",
       "verification": "Worker reports CSV/MD ID equality, valid dependency references and coverage totals; director verified arithmetic of reported counts only. Actual deliverables unavailable in current Library search and no independent visual review.",
-      "next": "Obtain actual five private files for director validation; review unresolved owner decisions; prioritize canonical character/space assets before new art.",
-      "limitations": "Some supplementary sections selectively reviewed, not line-by-line; no image inspection; exact asset approval evidence and decision register not independently inspected."
+      "next": "Obtain private deliverables for independent review; remove numeric height as a mandatory blocker; distinguish existing approved references from genuinely missing assets, then prepare minimal asset production queue.",
+      "limitations": "Some supplementary sections selectively reviewed, not line-by-line; no image inspection; exact asset approval evidence and decision register not independently inspected.",
+      "owner_decision_update": "Owner approved reuse-first preproduction: exact numerical height of main character not required; derive relative body scale from existing approved EP01 artwork. Preserve existing approved appearance and artwork. Produce only genuinely missing assets; revise only explicitly authorized defective cuts. No blanket EP01 redraw."
     },
     {
       "id": "EP02-REF-01",
@@ -207,7 +208,7 @@
       "limitations": "Full scope and identity-label report not independently verified; history rewrite cannot guarantee removal of previously downloaded copies."
     }
   ],
-  "next": "PF-011 independent deliverable review and outstanding owner decisions; PF-012 separate security review; bulk artwork remains on hold",
+  "next": "PF-011 private deliverable review and reuse-first asset planning; PF-012 security review; bulk artwork on hold",
   "waiting_for": [
     "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
     "Other candidates final approval remains pending",
