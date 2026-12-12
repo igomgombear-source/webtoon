@@ -173,7 +173,7 @@
     },
     {
       "id": "PF-011",
-      "status": "partial_cut_level_audit_pending",
+      "status": "worker_cut_audit_reported_director_review_pending",
       "owner": "existing story audit session",
       "scope": "Inventory remaining pre-production assets across all approved upcoming episodes, reuse approved assets and resolve missing model sheets before new bulk artwork",
       "depends_on": [
@@ -182,9 +182,10 @@
       ],
       "acceptance": "Complete private asset requirements matrix and evidence-linked approval gates; no duplicate design or unpublished content on public GitHub",
       "approval": "user adopted pre-production-first approach; individual asset approvals pending",
-      "result": "Worker reports expanded private inventory: 78 rows (A7/V24/C6/M41; P0 9/P1 21/P2 32/P3 16). Source transfer resolved. Counts provisional: preparation sections read; later episode cut bodies not exhaustively audited.",
-      "verification": "Director received worker report only. Scratchpad MD/CSV not available in current Library search. Independent file validation pending.",
-      "next": "Complete full cut-level audit across all episodes, hidden panels and reuse references; reconcile evidence and counts; deliver private downloadable MD/CSV and decision register; do not produce artwork."
+      "result": "Worker reports full 574/574 managed-cut coverage and 88 inventory rows (A6/V30/C3/M49; P0 7/P1 21/P2 37/P3 23). Earlier inventory superseded. Four private deliverables and separate PF-012 intake reported.",
+      "verification": "Worker reports CSV/MD ID equality, valid dependency references and coverage totals; director verified arithmetic of reported counts only. Actual deliverables unavailable in current Library search and no independent visual review.",
+      "next": "Obtain actual five private files for director validation; review unresolved owner decisions; prioritize canonical character/space assets before new art.",
+      "limitations": "Some supplementary sections selectively reviewed, not line-by-line; no image inspection; exact asset approval evidence and decision register not independently inspected."
     },
     {
       "id": "EP02-REF-01",
@@ -206,7 +207,7 @@
       "limitations": "Full scope and identity-label report not independently verified; history rewrite cannot guarantee removal of previously downloaded copies."
     }
   ],
-  "next": "PF-011 exhaustive cut-level inventory; independent PF-012 security review and owner-approved remediation; no new artwork",
+  "next": "PF-011 independent deliverable review and outstanding owner decisions; PF-012 separate security review; bulk artwork remains on hold",
   "waiting_for": [
     "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
     "Other candidates final approval remains pending",
