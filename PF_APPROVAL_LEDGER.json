@@ -644,5 +644,48 @@
         "Music room furniture obscures approximately half the chalkboard in the user's review; revise layout to keep writing surface unobstructed."
       ]
     }
+  },
+  "private_review_EP02_003R": {
+    "date": "2026-12-12",
+    "status": "proposed_photo_check_and_owner_approval_pending",
+    "locations": [
+      "B10",
+      "B11"
+    ],
+    "private_records": [
+      {
+        "file": "EP02-003R-B10-B11-v01.html",
+        "bytes": 5556256,
+        "sha256": "9237AA5C0A109D08B73A79617DE4B48A51D57A941B53D4BBEC5EA6A0861497D8"
+      },
+      {
+        "file": "EP02-003R-spatial-audit-v01.json",
+        "bytes": 172165,
+        "sha256": "101F1F551789A785F46ED28D5848A8B22401C5BE03F0B83310AD15DFCA52551F"
+      }
+    ],
+    "proposed_revision": [
+      "006",
+      "007",
+      "009",
+      "010",
+      "011a",
+      "012",
+      "013"
+    ],
+    "conditional_revision": [
+      "011c"
+    ],
+    "verify_before_retaining": [
+      "008-base",
+      "011b",
+      "014"
+    ],
+    "preserve": [
+      "008-inset"
+    ],
+    "approval": "pending",
+    "revision_authorized": false,
+    "approved_version_mandatory_for_future_episodes": true
   }
 }
