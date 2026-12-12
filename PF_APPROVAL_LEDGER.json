@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-12",
   "source_branch": "pf-review-revisions-20261129",
   "source_commit": "9227ed88c0c3f67ed19dc3ddd0dc05a870cb05d3",
   "scope": "EP01 comparison candidates and explicit approved data flags; not complete approval history",
@@ -8,7 +8,8 @@
     "approval_requires": "explicit user decision tied to exact candidate blob and layers",
     "review_candidate_does_not_authorize_integration": true,
     "publication_requires_separate_approval": true,
-    "unknown_is_not_approval": true
+    "unknown_is_not_approval": true,
+    "location_continuity": "PF_EP01_CONTINUITY_v04.html @ b872a1fc489535dbc0e8723f9799460a6a38c09d mandatory throughout EP02 and future work alongside private sheets. Latest owner decisions override conflicting artwork and old example counts. B06 owner photo required. B10 v02 architecture retained, unobstructed board, >=20 paired student desks with matching chairs, two pairs per row across central aisle, >=5 rows. B11 four opposed four-seat islands in 2x2, admin whiteboard only. S lower-left of lower-left island by entrance wall, H immediately right in plan. No inferred height or new architecture."
   },
   "candidates": [
     {
@@ -813,7 +814,63 @@
         "Reviewed actual 007,009,013 previews and v03 reference sheet. 007 shows 6 desks in two single-file columns; v03 room model illustrates wider desk banks and explicitly leaves exact count unresolved. No approved desk count or real dimensions verified. 007 figure scale/depth visually inconsistent; no verified numeric Seungmin height in cast.js. Exact generation cause cannot be established.",
         "009/013 show successive rows with incomplete visibility of opposed seats; v03 verification covers only two example islands, not four. Door-wall seat relationship not demonstrated."
       ],
-      "status": "three requested revisions pending; remaining candidates not automatically approved"
+      "status": "EP02-003R2 cancelled by owner. Prior findings retained. No revision dispatch or candidate approval."
     }
+  },
+  "spatial_preflight": {
+    "id": "EP02-REF-01",
+    "date": "2026-12-12",
+    "source": "9227ed88c0c3f67ed19dc3ddd0dc05a870cb05d3",
+    "record": "PF_EP01_CONTINUITY_v04.html",
+    "commit": "b872a1fc489535dbc0e8723f9799460a6a38c09d",
+    "authority": "Requirements active. Diagram dimensions and camera are test parameters only. No asset approval or resumption of artwork.",
+    "coverage": {
+      "production_cuts": 104,
+      "reader_cuts": 99,
+      "art_folder_webp": 119,
+      "B06": 3,
+      "B10": 4,
+      "B11": 33,
+      "comparison_entries": 7,
+      "distinct_visual_sources": 44
+    },
+    "ep01_followup": {
+      "correct": [
+        "008",
+        "019c",
+        "015",
+        "019-b",
+        "038"
+      ],
+      "verify": {
+        "B06": [
+          "043"
+        ],
+        "B10": [
+          "013 vs 021 corridor sightline",
+          "014 and 022 cabinet overlap vs board"
+        ],
+        "B11": [
+          "016/017 bezel and workstation",
+          "018-a/b orientation",
+          "019-a vs 024 vs 033-a and 040–042 door type",
+          "023-a/b, 027–029, 033-a/c, 039–042 desk geometry"
+        ]
+      }
+    },
+    "ep02_hold": [
+      "007 insufficient physical desks and inconsistent depth scale",
+      "009 and 013 four islands, fixed seats and sightlines unverified"
+    ],
+    "checks": [
+      "Plan bounds and static furniture separation, full board approach, 20 paired desks and chairs, 16 office seats and fixed S/H verified in schematic only.",
+      "46248 projection samples within clear lateral interval and above student furniture in B10 proxy. No inference about unseen architecture.",
+      "010, 021, 023-b, 078 scale comparison. Relative projection and foot contacts only. Style anchors 035, 050, 066."
+    ],
+    "open": [
+      "No separate approved turnaround or verified numerical height located.",
+      "Door mechanism and exact dimensions unresolved. Dynamic circulation and final drawn perspective require shot QA.",
+      "No revised artwork, candidate substitution, merge or publication authorized."
+    ]
   }
 }
