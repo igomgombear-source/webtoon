@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-12",
   "canonical_repository": "igomgombear-source/webtoon",
   "management_branch": "pf-handoff",
   "approval_ledger": "PF_APPROVAL_LEDGER.json",
@@ -81,12 +81,32 @@
       "acceptance": "no duplicated or reassigned specialist work; stop when direct independent work exhausted",
       "result": "PF_RESUME_PLAN.md",
       "verification": "reserved specialist tasks; no remaining verified independent tasks"
+    },
+    {
+      "id": "EP02-001",
+      "status": "complete_with_document_conflicts",
+      "owner": "GPT",
+      "scope": "Locate private approved storyboard source and existing reference records without publishing them",
+      "verification": "80-cut source and preparation checklist located in private Library; source header retains draft wording, cast age discrepancy with repository, existing model sheet approval separate from portrait approval",
+      "approval": "previous storyboard approval reported; no new image approval"
+    },
+    {
+      "id": "EP02-002",
+      "status": "ready_for_dispatch",
+      "owner": "Work (existing session; recommended High, actual model availability unverified)",
+      "depends_on": [
+        "EP02-001"
+      ],
+      "branch": "proposed independent EP02 branch; base pf-review-revisions-20261129 at 9227ed88c0c3f67ed19dc3ddd0dc05a870cb05d3",
+      "scope": "Verify existing visual references and produce pilot DRAFT art for cuts 2–4 only, subject to source and continuity gates; no redesign",
+      "acceptance": "3 draft candidates or explicit blockers; exact file/version and visual QA records; private content stays private; no publication or integration",
+      "approval": "pending",
+      "dispatch": "user to relay to existing specialist session"
     }
   ],
-  "next": null,
+  "next": "EP02-002",
   "waiting_for": [
-    "specialist tools available and user resumption instruction",
-    "user approval or new revision request",
-    "original Studio B recovery"
+    "EP02-002 specialist result and user approval",
+    "original Studio B recovery (paused)"
   ]
 }
