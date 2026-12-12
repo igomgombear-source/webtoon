@@ -521,5 +521,119 @@
       "user_evidence": "모두 기존 화풍과 동일해.",
       "decision": "style accepted; continuation authorized; final individual artwork approval not inferred"
     }
+  },
+  "private_review_EP02_003": {
+    "date": "2026-12-12",
+    "status": "director_review_pending",
+    "location": "Private project folder only",
+    "art_only": [
+      {
+        "file": "ep02-005-v01-DRAFT.webp",
+        "size": "1080x608",
+        "bytes": 813052,
+        "sha256": "2906C6C073624C0B3DC47E308D881D257FF4A7FD78C7011C6DBAD4F577375D93",
+        "layout": "W100",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-006-v01-DRAFT.webp",
+        "size": "1080x1350",
+        "bytes": 1180644,
+        "sha256": "1BA31B5B2E434BA7B40A9795BB6D161A4FC25428E139DF84AF4B614B9E991CCF",
+        "layout": "W80L",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-007-v01-DRAFT.webp",
+        "size": "1080x608",
+        "bytes": 568600,
+        "sha256": "AC81933F6E8F9510BF59AC6983A3E2D49503FC5ADE245477451878E830521111",
+        "layout": "W100",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-008-base-v01-DRAFT.webp",
+        "size": "1080x810",
+        "bytes": 793088,
+        "sha256": "E47738A578ECAA5D2ADD98A16078BBCF8561D10A5C207DAB0B2763FCBD1E9AEB",
+        "layout": "W100",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-008-inset-v01-DRAFT.webp",
+        "size": "432x396",
+        "bytes": 71718,
+        "sha256": "CAAE47483B7D0D6FD5406A56568F753BBADA85C021EB122D7D437095D47C7F50",
+        "layout": "W40R",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-009-v01-DRAFT.webp",
+        "size": "1080x608",
+        "bytes": 589272,
+        "sha256": "99668AC92795015C79C9AEA5228E13E91BD41062C7E094029647322C80EB0646",
+        "layout": "W100",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-010-v01-DRAFT.webp",
+        "size": "1080x810",
+        "bytes": 679616,
+        "sha256": "21249634D6BC81B5598205CAC71BE1D5B0DF2CAED895F75CAA986311CE90DFCB",
+        "layout": "W100",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-011a-v01-DRAFT.webp",
+        "size": "1080x1080",
+        "bytes": 1016562,
+        "sha256": "6FCA46FE0AE4C800AB0255D954F93A5D579DBD602C119178D27C816F01BE4A97",
+        "layout": "split3-a",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-011b-v01-DRAFT.webp",
+        "size": "1080x1080",
+        "bytes": 954702,
+        "sha256": "FE09E79655FE27944738122B0FFA702C7C1DFD5AFE62DB870DB07379237A8E21",
+        "layout": "split3-b",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-011c-v01-DRAFT.webp",
+        "size": "1080x1080",
+        "bytes": 1084618,
+        "sha256": "66144331F847908AA40926F69384596D9B7BECDD55B193A932ED39E3FAD867DA",
+        "layout": "split3-c",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-012-v01-DRAFT.webp",
+        "size": "1080x1350",
+        "bytes": 1166138,
+        "sha256": "4D4DB9F93DED5EFD632CAC6827434E851BAA97C144046EE3E874E0AFB385890E",
+        "layout": "W80R",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-013-v01-DRAFT.webp",
+        "size": "1080x608",
+        "bytes": 598166,
+        "sha256": "8F95B2636051691395F996C7C67A3EF0D3331D713CA85D3550917278739D9F5E",
+        "layout": "W100",
+        "approval": "pending"
+      },
+      {
+        "file": "ep02-014-v01-DRAFT.webp",
+        "size": "1080x1350",
+        "bytes": 1184530,
+        "sha256": "C557C08C4746DB6F53E554FD9C1C395CB4F599D23923A908CE7E044EB5BED4D9",
+        "layout": "W80R",
+        "approval": "pending"
+      }
+    ],
+    "qa": "EP02-003-private-QA-v01.json",
+    "integration": "not_integrated",
+    "approval": "pending"
   }
 }
