@@ -948,5 +948,10 @@
     ],
     "status": "approved reference geometry",
     "rule": "2026-12-13 owner approved remaining submitted PF-013A v01 reference geometry for B06 and B16 and relative scale guide SC-01. Prior B10 v03 and B11 v01 approvals remain. Scope is submitted reference geometry only; unresolved incidental details and unseen spaces are not canon. Unproduced locations not approved. No episode redraw, publication or deployment authorized."
+  },
+  "private_review_PF_013B": {
+    "status": "submitted_for_review",
+    "verification": "PF-013B_Private_v01.zip SHA256 d003e4d832ea538862d425f2806050cc272027adff5032e4fc9c9f475cfd69b8. 34 entries CRC and byte readback passed. 3 plans, 12 view files, 11 PDF pages rendered. Prior approved archive hashes preserved.",
+    "limitations": "Proposed geometry only. Initial occlusion adjusted. Static overlap and limited sightlines checked. Full blocking and dynamic clearance pending. No episode changes."
   }
 }
