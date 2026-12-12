@@ -173,7 +173,7 @@
     },
     {
       "id": "PF-011",
-      "status": "planned",
+      "status": "partial_blocked_pending_private_source_transfer",
       "owner": "unassigned",
       "scope": "Inventory remaining pre-production assets across all approved upcoming episodes, reuse approved assets and resolve missing model sheets before new bulk artwork",
       "depends_on": [
@@ -181,7 +181,10 @@
         "PF-010"
       ],
       "acceptance": "Complete private asset requirements matrix and evidence-linked approval gates; no duplicate design or unpublished content on public GitHub",
-      "approval": "user adopted pre-production-first approach; individual asset approvals pending"
+      "approval": "user adopted pre-production-first approach; individual asset approvals pending",
+      "result": "Worker reported EP01 inventory only (43 assets). EP02–06 source access unavailable; private MD/CSV remain in worker scratchpad, not independently reviewed.",
+      "verification": "Director located five private storyboard files, packaged unmodified byte-identical originals in a private attachment. EP02 internal DRAFT header conflicts with approved filename; use latest approval records and flag conflict.",
+      "next": "User attaches private source archive to existing worker session and resumes inventory; preserve prior work."
     },
     {
       "id": "EP02-REF-01",
@@ -193,9 +196,17 @@
       "verification": "PF_APPROVAL_LEDGER.json spatial_preflight",
       "approval": "Owner rules active. No new artwork approved.",
       "limitations": "Proxy dimensions only. Local browser interaction untested. Shot-specific redraw and QA held."
+    },
+    {
+      "id": "PF-012",
+      "status": "security_review_pending",
+      "owner": "director; remediation requires owner approval",
+      "scope": "Audit public repository for potentially confidential later-episode references and premature identity labels; identify exact paths, refs, history and exposure; propose least disruptive containment without reproducing sensitive text.",
+      "result": "Known reported document independently found with identical blob in three existing branches; no deletion, history rewrite, visibility or deployment changes.",
+      "limitations": "Full scope and identity-label report not independently verified; history rewrite cannot guarantee removal of previously downloaded copies."
     }
   ],
-  "next": "PF-011 pre-production inventory. No artwork dispatch.",
+  "next": "PF-011 private source transfer and completion; PF-012 security audit; artwork remains on hold",
   "waiting_for": [
     "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
     "Other candidates final approval remains pending",
