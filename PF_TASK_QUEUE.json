@@ -10,8 +10,9 @@
     "approved_asset_replacement_requires_user": true,
     "official_deploy_requires_user": true,
     "studio_new_development_paused": true,
-    "location_continuity": "All episodes including relevant existing arrivals: mandatory owner-supplied B06 photo, B10 approved v02 unchanged with fully accessible chalkboard, B11 2x2 islands (two desks facing two), no classroom chalkboard, existing administrative board only. Use private v03 sheets. Compare adjacent views. No unsupported geometry.",
-    "preproduction_before_bulk_art": true
+    "location_continuity": "PF_EP01_CONTINUITY_v04.html @ b872a1fc489535dbc0e8723f9799460a6a38c09d mandatory throughout EP02 and future work alongside private sheets. Latest owner decisions override conflicting artwork and old example counts. B06 owner photo required. B10 v02 architecture retained, unobstructed board, >=20 paired student desks with matching chairs, two pairs per row across central aisle, >=5 rows. B11 four opposed four-seat islands in 2x2, admin whiteboard only. S lower-left of lower-left island by entrance wall, H immediately right in plan. No inferred height or new architecture.",
+    "preproduction_before_bulk_art": true,
+    "production_gate": "EP02-REF-01 required. Hold artwork until relevant conflicts resolved and work authorized. Keep private evidence private. Record verification, errors, limitations and unfinished tasks. No chat images or summaries. On success reply done only."
   },
   "tasks": [
     {
@@ -131,14 +132,14 @@
     },
     {
       "id": "EP02-003R",
-      "status": "targeted_revision_required",
+      "status": "on_hold",
       "owner": "Work / Codex, configuration unverified",
       "depends_on": [
         "EP02-003"
       ],
       "scope": "Apply approved location decisions to existing EP01 arrival and affected EP02 drafts. Preserve all versions.",
       "acceptance": "Mandatory references active. Private versioned candidates only, visual comparison and original hash verification.",
-      "approval": "All episodes including relevant existing arrivals: mandatory owner-supplied B06 photo, B10 approved v02 unchanged with fully accessible chalkboard, B11 2x2 islands (two desks facing two), no classroom chalkboard, existing administrative board only. Use private v03 sheets. Compare adjacent views. No unsupported geometry.",
+      "approval": "PF_EP01_CONTINUITY_v04.html @ b872a1fc489535dbc0e8723f9799460a6a38c09d mandatory throughout EP02 and future work alongside private sheets. Latest owner decisions override conflicting artwork and old example counts. B06 owner photo required. B10 v02 architecture retained, unobstructed board, >=20 paired student desks with matching chairs, two pairs per row across central aisle, >=5 rows. B11 four opposed four-seat islands in 2x2, admin whiteboard only. S lower-left of lower-left island by entrance wall, H immediately right in plan. No inferred height or new architecture.",
       "limitations": "No measured dimensions or unconfirmed architecture. Individual drafts pending director review, including small equipment, grid margins, line details and conditional 011c. EP01 019c continuity alternate only. No integration or deployment.",
       "user_constraints": [
         "B11 staff room: no classroom chalkboard; preserve existing administrative whiteboard only if supported by approved references, not as a teaching chalkboard.",
@@ -147,18 +148,18 @@
       "result": "PF_APPROVAL_LEDGER.json private_review_EP02_003R v03 @ 707e1d4d",
       "verification": "Verified 14 private storage receipts and byte counts, 12 WebP decodes and source dimensions, 13 previous EP02 hashes and 139 baseline files, 65 embedded previews, 2 plans, 9 cameras, 18 day/night projections. B10 model identical to v02, 3395/3395 board samples clear per view. B11 eight seats checked across two example islands. Static footprint and circulation checks passed. Visual comparisons at review size.",
       "errors": "First office passes lacked clear opposed pairs. Revised before registration. Minor prop variations documented in private audit.",
-      "next": "EP02-003R2"
+      "next": "EP02-REF-01 findings. Await authorization."
     },
     {
       "id": "EP02-003R2",
-      "status": "ready_for_dispatch",
+      "status": "cancelled",
       "owner": "existing artwork session; High recommended; actual settings unverified",
       "depends_on": [
         "EP02-003R"
       ],
       "scope": "Update private B11 spatial reference to four 2x2 desk islands (16 seats), Seungmin against entrance wall, and revise EP02 007,009,013 only. Audit other dependent views without replacing them.",
       "acceptance": "B11 plan with 16 seats, door-wall seat and Hyoeun on Seungmin's right per storyboard; same room from 009 and 013. B10 approved structure retained; verify desk count/arrangement against approved evidence, unresolved count proposed not silently fixed. Project character/desk/piano/door against common scale and camera, preserve art style and v02. Private before/after candidates and comparison QA.; Seungmin occupies the lower-left outer corner seat of the lower-left island in the agreed floor-plan orientation, adjacent to the entrance wall; preserve Hyoeun immediately to her right. Lock orientation in the private plan rather than reinterpret left/right per camera.",
-      "approval": "pending",
+      "approval": "Cancelled by owner 2026-12-12. Archived scope only. Superseded by EP02-REF-01 preflight.",
       "limitations": "Exact music room desk total and official Seungmin numerical height not verified; generation internals unavailable; no new art generated by director."
     },
     {
@@ -181,11 +182,22 @@
       ],
       "acceptance": "Complete private asset requirements matrix and evidence-linked approval gates; no duplicate design or unpublished content on public GitHub",
       "approval": "user adopted pre-production-first approach; individual asset approvals pending"
+    },
+    {
+      "id": "EP02-REF-01",
+      "status": "completed",
+      "owner": "Work / Codex",
+      "scope": "EP01 visual evidence and spatial verification only",
+      "acceptance": "Location collection, conflicts, physical seating and shared projection verified at reference level.",
+      "result": "PF_EP01_CONTINUITY_v04.html @ b872a1fc489535dbc0e8723f9799460a6a38c09d",
+      "verification": "PF_APPROVAL_LEDGER.json spatial_preflight",
+      "approval": "Owner rules active. No new artwork approved.",
+      "limitations": "Proxy dimensions only. Local browser interaction untested. Shot-specific redraw and QA held."
     }
   ],
-  "next": "EP02-003R2; PF-011 pre-production inventory before new bulk artwork",
+  "next": "PF-011 pre-production inventory. No artwork dispatch.",
   "waiting_for": [
-    "Targeted correction 007,009,013 and owner review",
+    "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
     "Other candidates final approval remains pending",
     "Studio recovery paused"
   ]
