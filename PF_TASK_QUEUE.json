@@ -285,7 +285,7 @@
     },
     {
       "id": "PF-015",
-      "status": "ready_for_user_dispatch",
+      "status": "submitted_for_review",
       "scope": "Targeted final production-readiness test for EP02 using approved background geometry and existing cast/art, proposed non-background references in private test only; prepare minimal first production batch and reference mapping. No new episode artwork or replacement.",
       "depends_on": [
         "PF-013A",
@@ -294,10 +294,12 @@
       ],
       "acceptance": "Verify required references for first EP02 batch, existing draft and approved artwork distinctions, mobile composition and private evidence visibility; return private downloadable ZIP with concrete test results, cut-specific readiness, and only actual blockers. No repeat comprehensive audits.",
       "approval": "User requested next step; PF-014 proposals not explicitly approved. No publication or new episode artwork authorized.",
-      "limitations": "Two cast reference statuses and a legacy label source remain unverified; treat as blockers only for affected cuts. Worker dispatch and tests pending."
+      "limitations": "One inset RGB discrepancy, spatial corrections, individual approval holds and later cast lookup gaps recorded privately. Device and final per-cut verification pending. PF-014 proposals remain unapproved. No artwork changes or deployment.",
+      "date": "2026-12-13",
+      "verification": "PF-015_Private_v01.zip SHA256 d87f22af05495ad5f9a091fa66e6ebfcad6e9d7e50f9dcc8dbd7fc0d65fe5826. Seven entries CRC and byte verified. 80 cuts, 95 units. 26 existing draft hashes matched. Local Chrome checks at four widths, five screen surfaces each, scroll and Korean layout tests."
     }
   ],
-  "next": "PF-014 private review. Preserve approved geometry. Episode artwork held. PF-012 separate.",
+  "next": "PF-015 private readiness review. PF-014 proposals pending. Episode artwork held. PF-012 separate.",
   "waiting_for": [
     "PF-013A background and scale sheets review, D1–D3 and remaining spatial decisions",
     "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
