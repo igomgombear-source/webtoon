@@ -285,7 +285,7 @@
     },
     {
       "id": "PF-015",
-      "status": "submitted_for_review",
+      "status": "reviewed_first_batch_authorized_with_holds",
       "scope": "Targeted final production-readiness test for EP02 using approved background geometry and existing cast/art, proposed non-background references in private test only; prepare minimal first production batch and reference mapping. No new episode artwork or replacement.",
       "depends_on": [
         "PF-013A",
@@ -296,7 +296,26 @@
       "approval": "User requested next step; PF-014 proposals not explicitly approved. No publication or new episode artwork authorized.",
       "limitations": "One inset RGB discrepancy, spatial corrections, individual approval holds and later cast lookup gaps recorded privately. Device and final per-cut verification pending. PF-014 proposals remain unapproved. No artwork changes or deployment.",
       "date": "2026-12-13",
-      "verification": "PF-015_Private_v01.zip SHA256 d87f22af05495ad5f9a091fa66e6ebfcad6e9d7e50f9dcc8dbd7fc0d65fe5826. Seven entries CRC and byte verified. 80 cuts, 95 units. 26 existing draft hashes matched. Local Chrome checks at four widths, five screen surfaces each, scroll and Korean layout tests."
+      "verification": "PF-015_Private_v01.zip SHA256 d87f22af05495ad5f9a091fa66e6ebfcad6e9d7e50f9dcc8dbd7fc0d65fe5826. Seven entries CRC and byte verified. 80 cuts, 95 units. 26 existing draft hashes matched. Local Chrome checks at four widths, five screen surfaces each, scroll and Korean layout tests.",
+      "director_review": "Private ZIP retrieved; CRC and SHA256 match; 03_Batch.csv and first 15 matrix rows checked. Worker technical tests and full storyboard/visual verification not independently repeated. PF-014 proposal and individual art approval holds remain."
+    },
+    {
+      "id": "PF-016",
+      "status": "owner_accepted_production_reference",
+      "scope": "EP03–06 artwork reuse mapping, proposals not artwork approvals",
+      "result": "Private ZIP received, CRC passed; 390 matrix rows. Worker reported 19 direct reuse candidates, 12 partial, 41 future opportunities, 279 new artwork panels, 39 non-art panels.",
+      "limitations": "Source artwork approval exceptions and future dependencies remain; full independent visual audit not performed. No storyboard changes."
+    },
+    {
+      "id": "EP02-004",
+      "status": "ready_for_user_dispatch",
+      "scope": "EP02 first production batch through 015: preserve 001–005, 010–012, 014; targeted candidate corrections 006,007,009,013; 008 inset source/composition verification and correction; new 015a/b only. Use PF-015 batch and approved B10 v03/B11 geometry.",
+      "depends_on": [
+        "PF-015"
+      ],
+      "approval": "Owner authorized first batch production, individual artwork acceptance pending; PF-014 proposals not approved, hold only dependent work.",
+      "acceptance": "Private downloadable review ZIP of art-only versioned candidates, separate editable overlays and mobile preview, source mapping and QA. Existing artwork preserved. No merge, release or deployment.",
+      "limitations": "Existing draft reuse is not individual approval; verify existing source approvals, inset RGB match and necessary references; do not substitute unapproved assets. Worker dispatch pending."
     }
   ],
   "next": "PF-015 private readiness review. PF-014 proposals pending. Episode artwork held. PF-012 separate.",
