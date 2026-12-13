@@ -978,5 +978,14 @@
     "status": "submitted_for_review",
     "verification": "PF-015_Private_v01.zip SHA256 d87f22af05495ad5f9a091fa66e6ebfcad6e9d7e50f9dcc8dbd7fc0d65fe5826. Seven entries CRC and byte verified. 80 cuts, 95 units. 26 existing draft hashes matched. Local Chrome checks at four widths, five screen surfaces each, scroll and Korean layout tests.",
     "limitations": "One inset RGB discrepancy, spatial corrections, individual approval holds and later cast lookup gaps recorded privately. Device and final per-cut verification pending. PF-014 proposals remain unapproved. No artwork changes or deployment."
+  },
+  "private_review_EP02_004": {
+    "date": "2026-12-13",
+    "status": "director_visual_review_owner_review_pending",
+    "receipt": {
+      "file": "EP02-004_Private_v01.zip",
+      "sha256": "7d22f8010ca6218fd47c0416f63ca573539300a0d0822ddad5ceb769c4731d49"
+    },
+    "director_review": "EP02-004 private ZIP received via Library, SHA256 7d22f8010ca6218fd47c0416f63ca573539300a0d0822ddad5ceb769c4731d49; 46 entries CRC passed, 45 SHA256SUMS entries verified, all 21 keep/before artwork hashes match PF-015 source CSV. Director inspected all seven new candidates and five previous drafts in comparison contact sheet; checked source storyboard 006–015 and PF-015 batch. Recommend owner review; 009 teacher cluster facing/position relative to whiteboard needs targeted continuity check; 007 left furniture overlap, warmer lighting and 013 background extras omission noted. 008 crop equality to original and mobile tests are worker-reported, not independently rerun. No exact visible seat count or projection proof, full episode or device QA, individual owner approval, integration or deployment. Existing approvals unchanged."
   }
 }
