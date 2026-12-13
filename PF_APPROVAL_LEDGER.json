@@ -972,5 +972,11 @@
     "limitations": "Owner review pending for proposals and D4/D5. Legacy label lookup returned 404. Browser launch failed, mobile overlay verification outstanding. No episode edits or release.",
     "date": "2026-12-13",
     "director_review": "PF-014 private ZIP received; SHA256 8ffe8b3cc5d797f251e11699916d057278aa215445dd68eb029088ebde71b8f8, 77 entries CRC passed, 76 manifest hashes and 34 reuse CSV hashes independently verified, 36 SVG XML parsed, 12 PDF pages rendered and visually inspected. Existing assets: 7 data flags not individual approval, 21 linked references, 2 model candidates, 4 implementation files. New costume/prop/UI references are proposals. Existing approved character appearances and seven backgrounds preserved per worker report. Remaining: verify two character references before any new design, costume/prop/UI owner acceptance; missing legacy label source; browser/mobile compositing, final fonts and per-cut perspective unverified. Independent full storyboard comparison and prior archive byte comparison not performed. No episode edits or publication authorized."
+  },
+  "private_review_PF_015": {
+    "date": "2026-12-13",
+    "status": "submitted_for_review",
+    "verification": "PF-015_Private_v01.zip SHA256 d87f22af05495ad5f9a091fa66e6ebfcad6e9d7e50f9dcc8dbd7fc0d65fe5826. Seven entries CRC and byte verified. 80 cuts, 95 units. 26 existing draft hashes matched. Local Chrome checks at four widths, five screen surfaces each, scroll and Korean layout tests.",
+    "limitations": "One inset RGB discrepancy, spatial corrections, individual approval holds and later cast lookup gaps recorded privately. Device and final per-cut verification pending. PF-014 proposals remain unapproved. No artwork changes or deployment."
   }
 }
