@@ -201,11 +201,12 @@
     },
     {
       "id": "PF-012",
-      "status": "priority_security_review_pending",
+      "status": "deferred_nonblocking_owner_priority",
       "owner": "director; remediation requires owner approval",
       "scope": "Audit public repository for potentially confidential later-episode references and premature identity labels; identify exact paths, refs, history and exposure; propose least disruptive containment without reproducing sensitive text.",
       "result": "Known reported document independently found with identical blob in three existing branches; no deletion, history rewrite, visibility or deployment changes. A further reported production-list metadata exposure was independently confirmed at the reported branch. Detailed content withheld from public management records.",
-      "limitations": "Full scope and identity-label report not independently verified; history rewrite cannot guarantee removal of previously downloaded copies."
+      "limitations": "Full scope and identity-label report not independently verified; history rewrite cannot guarantee removal of previously downloaded copies.",
+      "owner_priority_update": "2026-12-13 owner clarified the webtoon is intended primarily for one personal reader and other people viewing the work is acceptable. Spoiler protection for general readers is not a production priority. Defer PF-012 broad spoiler/exposure audit; do not block production on it. Continue protecting private reference photographs and personal information; this is not authorization to publish private source materials or alter repository visibility/history."
     },
     {
       "id": "PF-011A",
