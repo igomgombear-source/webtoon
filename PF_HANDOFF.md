@@ -194,3 +194,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - 2026-12-14 owner explicitly approved EP02-005 Private v02 story panels 016–026 (11 panels). The alternative 021 remains preserved outside the sequence; no separate approval of that alternative. Director observations on 021 eyeline, lighting transition and 024 phone design retained as nonblocking continuity notes. EP02-004 and PF-014 approval states unchanged. No integration, merge or deployment authorized by this approval.
 
 - 2026-12-14 owner explicitly approved EP02-005_Private_v02 main sequence panels 016–026 after director review. Preserve the 021 alternate separately as unapproved/non-sequence. Previously noted minor continuity observations retained for final episode QA; no regeneration authorized. EP02-004 individual approval remains separate; no integration, merge, or deployment authorized.
+
+- 2026-12-14 / EP02-006 / 사용자 다음 배치 착수 지시. 027–038 총 12컷 신규 원화 후보 배정, 11/2 교실 장면 종료까지. PF-015 컷별 기준과 기존 승인 콘티 대조. 수첩은 콘티 명시 외형 우선, PF-014 제안은 미승인 상태 유지. 원화별 즉시 저장·검증, 비공개 ZIP/Library 링크 필수. 기존 승인·후보 원화 보존, 실제 작화·통합·배포 미실시.
