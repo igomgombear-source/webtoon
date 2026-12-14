@@ -990,12 +990,12 @@
   },
   "private_review_EP02_005": {
     "date": "2026-12-14",
-    "status": "owner_approved_story_artwork_016_026",
+    "status": "owner_approved_main_sequence_016_026",
     "receipt": {
       "file": "EP02-005_Private_v02.zip",
       "sha256": "b2558d61fdf30051d517a165c0b483a8d85d490b895620da596ac51550a8615f"
     },
     "director_review": "2026-12-14 EP02-005R v02 private ZIP received from Library, SHA256 b2558d61fdf30051d517a165c0b483a8d85d490b895620da596ac51550a8615f; 40 entries CRC passed, 39 SHA256SUMS verified, all 12 WebP RGB pixel arrays match packaged PNGs. Director visually reviewed 11 story candidates and 021 alternative via contact sheet. 017/019 supporting character appearance consistent; 021 phone eyeline and warm versus cool light transition 021/022, 024 phone lens continuity should be checked. Recommend owner review; 021 alternate preserved outside sequence. Prior v01 archive byte preservation and browser checks worker-reported, not independently rerun; full storyboard/source reference and actual phone device verification pending. No individual approval, integration or deployment.",
-    "owner_approval": "2026-12-14 owner explicitly approved EP02-005 Private v02 story panels 016–026 (11 panels). The alternative 021 remains preserved outside the sequence; no separate approval of that alternative. Director observations on 021 eyeline, lighting transition and 024 phone design retained as nonblocking continuity notes. EP02-004 and PF-014 approval states unchanged. No integration, merge or deployment authorized by this approval."
+    "owner_approval": "2026-12-14 owner explicitly approved EP02-005_Private_v02 main sequence panels 016–026 after director review. Preserve the 021 alternate separately as unapproved/non-sequence. Previously noted minor continuity observations retained for final episode QA; no regeneration authorized. EP02-004 individual approval remains separate; no integration, merge, or deployment authorized."
   }
 }
