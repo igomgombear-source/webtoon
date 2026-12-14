@@ -330,6 +330,18 @@
       "limitations": "New incidental supporting character and B22 scene design must be treated as candidates, not approved canon. Verify existing approved U13; hold only unavailable/unapproved dependencies. Worker dispatch pending.",
       "director_review": "2026-12-14 EP02-005R v02 private ZIP received from Library, SHA256 b2558d61fdf30051d517a165c0b483a8d85d490b895620da596ac51550a8615f; 40 entries CRC passed, 39 SHA256SUMS verified, all 12 WebP RGB pixel arrays match packaged PNGs. Director visually reviewed 11 story candidates and 021 alternative via contact sheet. 017/019 supporting character appearance consistent; 021 phone eyeline and warm versus cool light transition 021/022, 024 phone lens continuity should be checked. Recommend owner review; 021 alternate preserved outside sequence. Prior v01 archive byte preservation and browser checks worker-reported, not independently rerun; full storyboard/source reference and actual phone device verification pending. No individual approval, integration or deployment.",
       "owner_approval": "2026-12-14 owner explicitly approved EP02-005_Private_v02 main sequence panels 016–026 after director review. Preserve the 021 alternate separately as unapproved/non-sequence. Previously noted minor continuity observations retained for final episode QA; no regeneration authorized. EP02-004 individual approval remains separate; no integration, merge, or deployment authorized."
+    },
+    {
+      "id": "EP02-006",
+      "status": "ready_for_user_dispatch",
+      "scope": "Third production batch: EP02 panels 027–038 only (12 new art candidates); end at date transition, preserve 001–026 and all existing versions. Use B07/B08 and approved existing character references. Notebook design follows storyboard; PF-014 proposal remains provisional.",
+      "depends_on": [
+        "PF-015",
+        "EP02-005"
+      ],
+      "approval": "Owner requested next batch; 016–026 approved. 027–038 candidates require owner review; no blanket approval of PF-014 or EP02-004.",
+      "acceptance": "12 art-only versioned WebP candidates or documented affected holds, editable lettering layers, sequence preview, manifest, contact sheet, QA, and downloadable private ZIP or Library link. Save and verify each generated original immediately.",
+      "limitations": "Notebook reference proposal not individually approved; use storyboard-established features, submit as candidate, hold any unresolved dependent panel only. Actual artwork production and dispatch pending. No merge or deployment."
     }
   ],
   "next": "PF-015 private readiness review. PF-014 proposals pending. Episode artwork held. PF-012 separate.",
