@@ -320,7 +320,7 @@
     },
     {
       "id": "EP02-005",
-      "status": "director_visual_review_owner_review_pending",
+      "status": "owner_approved_artwork",
       "scope": "Batch 02: new artwork candidates for panels 016–026 only, based on approved EP02 storyboard and PF-015 matrix; keep 001–015 unchanged. B22 minimal scene-specific continuity; B07/B08 existing references. Separate U13 overlay. No extra full background audit.",
       "depends_on": [
         "PF-015"
@@ -328,7 +328,8 @@
       "approval": "Owner requests next batch; EP02-004 individual acceptance remains pending, not implicitly approved. PF-014 proposals remain unapproved.",
       "acceptance": "11 art-only WebP candidates or explicitly documented affected holds, editable overlays, private mobile preview and QA ZIP; no storyboard changes, merge or release.",
       "limitations": "New incidental supporting character and B22 scene design must be treated as candidates, not approved canon. Verify existing approved U13; hold only unavailable/unapproved dependencies. Worker dispatch pending.",
-      "director_review": "2026-12-14 EP02-005R v02 private ZIP received from Library, SHA256 b2558d61fdf30051d517a165c0b483a8d85d490b895620da596ac51550a8615f; 40 entries CRC passed, 39 SHA256SUMS verified, all 12 WebP RGB pixel arrays match packaged PNGs. Director visually reviewed 11 story candidates and 021 alternative via contact sheet. 017/019 supporting character appearance consistent; 021 phone eyeline and warm versus cool light transition 021/022, 024 phone lens continuity should be checked. Recommend owner review; 021 alternate preserved outside sequence. Prior v01 archive byte preservation and browser checks worker-reported, not independently rerun; full storyboard/source reference and actual phone device verification pending. No individual approval, integration or deployment."
+      "director_review": "2026-12-14 EP02-005R v02 private ZIP received from Library, SHA256 b2558d61fdf30051d517a165c0b483a8d85d490b895620da596ac51550a8615f; 40 entries CRC passed, 39 SHA256SUMS verified, all 12 WebP RGB pixel arrays match packaged PNGs. Director visually reviewed 11 story candidates and 021 alternative via contact sheet. 017/019 supporting character appearance consistent; 021 phone eyeline and warm versus cool light transition 021/022, 024 phone lens continuity should be checked. Recommend owner review; 021 alternate preserved outside sequence. Prior v01 archive byte preservation and browser checks worker-reported, not independently rerun; full storyboard/source reference and actual phone device verification pending. No individual approval, integration or deployment.",
+      "owner_approval": "2026-12-14 owner explicitly approved EP02-005 Private v02 story panels 016–026 (11 panels). The alternative 021 remains preserved outside the sequence; no separate approval of that alternative. Director observations on 021 eyeline, lighting transition and 024 phone design retained as nonblocking continuity notes. EP02-004 and PF-014 approval states unchanged. No integration, merge or deployment authorized by this approval."
     }
   ],
   "next": "PF-015 private readiness review. PF-014 proposals pending. Episode artwork held. PF-012 separate.",
