@@ -308,7 +308,7 @@
     },
     {
       "id": "EP02-004",
-      "status": "director_visual_review_owner_review_pending",
+      "status": "director_reviewed_consolidated_owner_review_pending",
       "scope": "EP02 first production batch through 015: preserve 001–005, 010–012, 014; targeted candidate corrections 006,007,009,013; 008 inset source/composition verification and correction; new 015a/b only. Use PF-015 batch and approved B10 v03/B11 geometry.",
       "depends_on": [
         "PF-015"
@@ -316,7 +316,8 @@
       "approval": "Owner authorized first batch production, individual artwork acceptance pending; PF-014 proposals not approved, hold only dependent work.",
       "acceptance": "Private downloadable review ZIP of art-only versioned candidates, separate editable overlays and mobile preview, source mapping and QA. Existing artwork preserved. No merge, release or deployment.",
       "limitations": "Existing draft reuse is not individual approval; verify existing source approvals, inset RGB match and necessary references; do not substitute unapproved assets. Worker dispatch pending.",
-      "director_review": "EP02-004 private ZIP received via Library, SHA256 7d22f8010ca6218fd47c0416f63ca573539300a0d0822ddad5ceb769c4731d49; 46 entries CRC passed, 45 SHA256SUMS entries verified, all 21 keep/before artwork hashes match PF-015 source CSV. Director inspected all seven new candidates and five previous drafts in comparison contact sheet; checked source storyboard 006–015 and PF-015 batch. Recommend owner review; 009 teacher cluster facing/position relative to whiteboard needs targeted continuity check; 007 left furniture overlap, warmer lighting and 013 background extras omission noted. 008 crop equality to original and mobile tests are worker-reported, not independently rerun. No exact visible seat count or projection proof, full episode or device QA, individual owner approval, integration or deployment. Existing approvals unchanged."
+      "director_review": "EP02-004 private ZIP received via Library, SHA256 7d22f8010ca6218fd47c0416f63ca573539300a0d0822ddad5ceb769c4731d49; 46 entries CRC passed, 45 SHA256SUMS entries verified, all 21 keep/before artwork hashes match PF-015 source CSV. Director inspected all seven new candidates and five previous drafts in comparison contact sheet; checked source storyboard 006–015 and PF-015 batch. Recommend owner review; 009 teacher cluster facing/position relative to whiteboard needs targeted continuity check; 007 left furniture overlap, warmer lighting and 013 background extras omission noted. 008 crop equality to original and mobile tests are worker-reported, not independently rerun. No exact visible seat count or projection proof, full episode or device QA, individual owner approval, integration or deployment. Existing approvals unchanged.",
+      "review_gate": "Full-episode private preview; nonblocking for later batches."
     },
     {
       "id": "EP02-005",
@@ -352,5 +353,6 @@
     "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
     "Other candidates final approval remains pending",
     "Studio recovery paused"
-  ]
+  ],
+  "owner_review_policy": "2026-12-16 owner changed approval cadence: continue episode production without requesting owner approval after each batch. Director/worker QA, version preservation, actual file delivery, and manifest tracking remain mandatory. Assemble completed panels and editable overlays into a private full-episode reading preview for one consolidated owner review. Interim candidates may be used in that private preview without being marked owner-approved. Existing explicit approvals remain valid; earlier pending candidates stay pending until consolidated review. Record minor issues for final review; escalate only genuine blockers that cannot be resolved within established canon. No public merge, deployment, or overwrite of approved artwork authorized."
 }
