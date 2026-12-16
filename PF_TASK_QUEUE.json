@@ -345,6 +345,18 @@
       "limitations": "Notebook reference proposal not individually approved; use storyboard-established features, submit as candidate, hold any unresolved dependent panel only. Actual artwork production and dispatch pending. No merge or deployment.",
       "director_review": "2026-12-16 EP02-006 private ZIP received via Library; SHA256 d4b10895d0244d73414e4b453b632ead0cec8daf58c0555bdf8bf349c516c74a. 52 entries CRC passed, 51 manifest lengths/hashes matched, 12 WebPs decoded, 14 SVGs parsed. Director inspected 12-art contact sheet, full supplied 360px static composite in three sections, compared storyboard 27–38 and prior approved 021/026. 029 elastic band not clearly visible and desk/object placement differs from 027; 030 speaker moves relative to 021, 033/036 reverse-view board and seating continuity unresolved. 028/035 editable text legible in supplied static render; 034/037 face/costume continuity broadly satisfactory. Seven same-size WebPs equal corresponding PNG RGB; five resized/cropped outputs not exact simple crops of originals in director test, conversion input not available for independent losslessness verification. Browser/device tests and EP01 student identity not independently verified; B07/B08 standalone references unavailable per worker QA. Recommend targeted continuity check/correction before approval; no owner acceptance, integration or deployment.",
       "owner_approval": "2026-12-16 owner explicitly approved EP02-006_Private_v01 panels 027–038 following director review. Preserve all 12 approved artwork candidates and original files. Retain noted minor notebook and classroom continuity observations for final episode QA; no regeneration or modification authorized by this approval. EP02-004 and PF-014 approval states unchanged. No integration, merge or deployment authorized."
+    },
+    {
+      "id": "EP02-007",
+      "status": "ready_for_user_dispatch",
+      "scope": "Batch 04: panels 039–050, twelve new main artwork candidates and one exact EP01-041 inset crop; funeral exterior, altar, reception room. Preserve 001–038. Use approved storyboard and PF-015. Minimal scene-specific geometry only.",
+      "depends_on": [
+        "PF-015",
+        "EP02-006"
+      ],
+      "approval": "Owner authorized continued batch production with consolidated full-episode private preview review; no per-batch owner approval required. Candidates remain unapproved until review.",
+      "acceptance": "12 versioned artwork-only WebPs, original images, separately editable inset and dialogue layers, mobile preview, manifest, QA, actual private downloadable ZIP or Library link; verify each original immediately on save.",
+      "limitations": "Funeral layouts and incidental details are production candidates; no approved source substitutions, storyboard modifications, public integration or deployment. Worker dispatch pending."
     }
   ],
   "next": "PF-015 private readiness review. PF-014 proposals pending. Episode artwork held. PF-012 separate.",
