@@ -388,7 +388,7 @@
     },
     {
       "id": "EP02-009",
-      "status": "ready_for_user_dispatch",
+      "status": "delivered_private_candidate",
       "scope": "Final EP02 batch 066–080: 15 new artwork units (066 three strips), 3 exact-source quotation strips at 075, 1 exact-source memory inset at 076, standalone U19 at 071, editable U18/U20/U21 and text layers. Preserve 001–065.",
       "depends_on": [
         "PF-015",
@@ -396,7 +396,24 @@
       ],
       "approval": "Consolidated episode review only; provisional candidates allowed in private preview. No per-batch owner approval.",
       "acceptance": "Versioned originals and artwork WebPs, source-derived crops and editable overlays, private mobile reading preview, manifest, QA and verified accessible archive registered in designated records. On successful completion respond exactly done, no user-facing report.",
-      "limitations": "EP02-007 archive remains unreceived; EP02-008 completion not verified. Worker must check prior records and finish outstanding dependencies without regenerating valid existing artwork. No public deployment or canonical approval."
+      "limitations": "EP02-007 archive remains unreceived; EP02-008 completion not verified. Worker must check prior records and finish outstanding dependencies without regenerating valid existing artwork. No public deployment or canonical approval.",
+      "worker_delivery": {
+        "date": "2026-12-16",
+        "filename": "EP02-009_Private_v01.zip",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_9c171f4edae08191b93fe44b153e99c2&account_id=personal",
+        "bytes": 86220886,
+        "sha256": "6a9e253983f52529abe3a87a8e839fef2400ea3c99404f5fbc81e7a384a8d2d1",
+        "entries": 102,
+        "owner_approved": false,
+        "checks": "PNG decode + durable receipts, WebP lossless roundtrip, source SHA256, XML parse, storyboard text, layout and raster review, HTML embedded art equality, ZIP CRC and member SHA256 verified. Private Library upload succeeded.",
+        "records": "QA.md, manifest.csv, panels.json, production.jsonl, saves.jsonl, layout.csv inside archive",
+        "location": "/웹툰 <마지막 접속>/EP02-009_Private_v01.zip",
+        "scope": "066–080. 15 new lossless artwork WebPs, 16 original PNGs, 3 source strips, 1 memory crop, U19 standalone, U18/U20/U21 and U10 excerpt, separate lettering, contact and offline scroll. No holds.",
+        "prior_status": "008 had saved originals but pending assembly. Completed without regenerating valid art and registered separately. Both 008 and 009 archives downloaded back from Library and SHA256 matched.",
+        "additional_checks": "Re-downloaded ZIP test passed. Verified 8 Git blobs, 4 unmodified source crop pixel comparisons, 19 unit dimensions and intervals, 3 neutral phone masks, 360 proof and ending. See sources.json and QA.md for next-episode continuity.",
+        "errors_and_fixes": "070 counter perspective corrected in 070b. Repositioned first quotation and corrected between-panel proof clipping and fractional layout parsing. Original versions retained.",
+        "limitations_and_unfinished": "Provisional phone UI. U10 excerpt typeset from original data. Review small furniture, hand, stain contour and light differences as a full episode. Chromium executable absent, physical-device timing, font substitution and consolidated owner review pending. Full-episode assembly is a subsequent task."
+      }
     }
   ],
   "next": "PF-015 private readiness review. PF-014 proposals pending. Episode artwork held. PF-012 separate.",
