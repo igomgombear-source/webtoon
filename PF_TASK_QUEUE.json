@@ -361,7 +361,7 @@
     },
     {
       "id": "EP02-008",
-      "status": "ready_for_user_dispatch",
+      "status": "delivered_private_candidate",
       "scope": "Panels 051–065, funeral exterior and same-night home sequence; 14 illustrated panels including split 055 (15 artwork units), 060 UI-only. Preserve all prior artwork. Use exact approved EP02 storyboard/PF-015, B16 and prior B26 exterior continuity.",
       "depends_on": [
         "PF-015",
@@ -369,7 +369,22 @@
       ],
       "approval": "Continue without per-batch owner review. Verify approved cast and CO-06 before dependent cuts 052–056; if unavailable hold only affected cuts, proceed independently. PF-014 UI proposals may be used as versioned private preview candidates only.",
       "acceptance": "Versioned art-only WebPs, originals, separate editable U15/U16/U17 and dialogue layers, mobile preview, manifest and QA, actual private downloadable archive. Do not mark candidates owner approved.",
-      "limitations": "EP02-007 archive pending independent receipt/review; exact existing exterior reference must be available to worker. No public deployment or overwrite."
+      "limitations": "EP02-007 archive pending independent receipt/review; exact existing exterior reference must be available to worker. No public deployment or overwrite.",
+      "worker_delivery": {
+        "date": "2026-12-16",
+        "filename": "EP02-008_Private_v01.zip",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_6f2b3162d60481919a6abd683fdf2805&account_id=personal",
+        "bytes": 93201999,
+        "sha256": "e5f128849664e02f80ced1a69a93dc9df92724da20d4794e51c01a96df7879bd",
+        "entries": 79,
+        "owner_approved": false,
+        "checks": "PNG decode + durable receipts, WebP lossless roundtrip, source SHA256, XML parse, storyboard text, layout and raster review, HTML embedded art equality, ZIP CRC and member SHA256 verified. Private Library upload succeeded.",
+        "records": "QA.md, manifest.csv, panels.json, production.jsonl, saves.jsonl, layout.csv inside archive",
+        "location": "/웹툰 <마지막 접속>/EP02-008_Private_v01.zip",
+        "scope": "051–065, 15 new art WebPs, 18 original PNGs, 060 UI only, U15–U17 provisional. No holds. Approved character specification and CO-06 checked before dependent art.",
+        "errors_and_fixes": "Reframed 053, removed misplaced intercom and interior mist, corrected zoom contrast and line breaks. Kept original versions.",
+        "limitations_and_unfinished": "See QA.md for architectural details, sleeve and phone detail variation. Device motion, fallback fonts and unified owner review pending."
+      }
     },
     {
       "id": "EP02-009",
@@ -391,5 +406,6 @@
     "Other candidates final approval remains pending",
     "Studio recovery paused"
   ],
-  "owner_review_policy": "2026-12-16 owner changed approval cadence: continue episode production without requesting owner approval after each batch. Director/worker QA, version preservation, actual file delivery, and manifest tracking remain mandatory. Assemble completed panels and editable overlays into a private full-episode reading preview for one consolidated owner review. Interim candidates may be used in that private preview without being marked owner-approved. Existing explicit approvals remain valid; earlier pending candidates stay pending until consolidated review. Record minor issues for final review; escalate only genuine blockers that cannot be resolved within established canon. No public merge, deployment, or overwrite of approved artwork authorized."
+  "owner_review_policy": "2026-12-16 owner changed approval cadence: continue episode production without requesting owner approval after each batch. Director/worker QA, version preservation, actual file delivery, and manifest tracking remain mandatory. Assemble completed panels and editable overlays into a private full-episode reading preview for one consolidated owner review. Interim candidates may be used in that private preview without being marked owner-approved. Existing explicit approvals remain valid; earlier pending candidates stay pending until consolidated review. Record minor issues for final review; escalate only genuine blockers that cannot be resolved within established canon. No public merge, deployment, or overwrite of approved artwork authorized.",
+  "worker_reporting_policy": "Subsequent assignments: archive privately, verify and register links, QA, errors, limitations and unfinished tasks. No user-facing images, progress or summaries. Reply exactly done only after verified completion. No per-batch approval request."
 }
