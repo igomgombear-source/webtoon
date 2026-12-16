@@ -997,5 +997,14 @@
     },
     "director_review": "2026-12-14 EP02-005R v02 private ZIP received from Library, SHA256 b2558d61fdf30051d517a165c0b483a8d85d490b895620da596ac51550a8615f; 40 entries CRC passed, 39 SHA256SUMS verified, all 12 WebP RGB pixel arrays match packaged PNGs. Director visually reviewed 11 story candidates and 021 alternative via contact sheet. 017/019 supporting character appearance consistent; 021 phone eyeline and warm versus cool light transition 021/022, 024 phone lens continuity should be checked. Recommend owner review; 021 alternate preserved outside sequence. Prior v01 archive byte preservation and browser checks worker-reported, not independently rerun; full storyboard/source reference and actual phone device verification pending. No individual approval, integration or deployment.",
     "owner_approval": "2026-12-14 owner explicitly approved EP02-005_Private_v02 main sequence panels 016–026 after director review. Preserve the 021 alternate separately as unapproved/non-sequence. Previously noted minor continuity observations retained for final episode QA; no regeneration authorized. EP02-004 individual approval remains separate; no integration, merge, or deployment authorized."
+  },
+  "private_review_EP02_006": {
+    "date": "2026-12-16",
+    "status": "director_reviewed_targeted_continuity_issues_owner_review_pending",
+    "receipt": {
+      "file": "EP02-006_Private_v01.zip",
+      "sha256": "d4b10895d0244d73414e4b453b632ead0cec8daf58c0555bdf8bf349c516c74a"
+    },
+    "director_review": "2026-12-16 EP02-006 private ZIP received via Library; SHA256 d4b10895d0244d73414e4b453b632ead0cec8daf58c0555bdf8bf349c516c74a. 52 entries CRC passed, 51 manifest lengths/hashes matched, 12 WebPs decoded, 14 SVGs parsed. Director inspected 12-art contact sheet, full supplied 360px static composite in three sections, compared storyboard 27–38 and prior approved 021/026. 029 elastic band not clearly visible and desk/object placement differs from 027; 030 speaker moves relative to 021, 033/036 reverse-view board and seating continuity unresolved. 028/035 editable text legible in supplied static render; 034/037 face/costume continuity broadly satisfactory. Seven same-size WebPs equal corresponding PNG RGB; five resized/cropped outputs not exact simple crops of originals in director test, conversion input not available for independent losslessness verification. Browser/device tests and EP01 student identity not independently verified; B07/B08 standalone references unavailable per worker QA. Recommend targeted continuity check/correction before approval; no owner acceptance, integration or deployment."
   }
 }
