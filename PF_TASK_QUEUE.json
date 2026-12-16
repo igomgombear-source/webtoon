@@ -348,7 +348,7 @@
     },
     {
       "id": "EP02-007",
-      "status": "ready_for_user_dispatch",
+      "status": "worker_reported_complete_archive_pending",
       "scope": "Batch 04: panels 039–050, twelve new main artwork candidates and one exact EP01-041 inset crop; funeral exterior, altar, reception room. Preserve 001–038. Use approved storyboard and PF-015. Minimal scene-specific geometry only.",
       "depends_on": [
         "PF-015",
@@ -356,7 +356,20 @@
       ],
       "approval": "Owner authorized continued batch production with consolidated full-episode private preview review; no per-batch owner approval required. Candidates remain unapproved until review.",
       "acceptance": "12 versioned artwork-only WebPs, original images, separately editable inset and dialogue layers, mobile preview, manifest, QA, actual private downloadable ZIP or Library link; verify each original immediately on save.",
-      "limitations": "Funeral layouts and incidental details are production candidates; no approved source substitutions, storyboard modifications, public integration or deployment. Worker dispatch pending."
+      "limitations": "Funeral layouts and incidental details are production candidates; no approved source substitutions, storyboard modifications, public integration or deployment. Worker dispatch pending.",
+      "worker_report": "039–050 completed, owner-requested funeral entrance sign included; reported ZIP 87.1 MB and CRC pass; minor tableware and device QA deferred. Actual archive not received, no independent verification."
+    },
+    {
+      "id": "EP02-008",
+      "status": "ready_for_user_dispatch",
+      "scope": "Panels 051–065, funeral exterior and same-night home sequence; 14 illustrated panels including split 055 (15 artwork units), 060 UI-only. Preserve all prior artwork. Use exact approved EP02 storyboard/PF-015, B16 and prior B26 exterior continuity.",
+      "depends_on": [
+        "PF-015",
+        "EP02-007"
+      ],
+      "approval": "Continue without per-batch owner review. Verify approved cast and CO-06 before dependent cuts 052–056; if unavailable hold only affected cuts, proceed independently. PF-014 UI proposals may be used as versioned private preview candidates only.",
+      "acceptance": "Versioned art-only WebPs, originals, separate editable U15/U16/U17 and dialogue layers, mobile preview, manifest and QA, actual private downloadable archive. Do not mark candidates owner approved.",
+      "limitations": "EP02-007 archive pending independent receipt/review; exact existing exterior reference must be available to worker. No public deployment or overwrite."
     }
   ],
   "next": "PF-015 private readiness review. PF-014 proposals pending. Episode artwork held. PF-012 separate.",
