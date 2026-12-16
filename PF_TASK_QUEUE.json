@@ -370,6 +370,18 @@
       "approval": "Continue without per-batch owner review. Verify approved cast and CO-06 before dependent cuts 052–056; if unavailable hold only affected cuts, proceed independently. PF-014 UI proposals may be used as versioned private preview candidates only.",
       "acceptance": "Versioned art-only WebPs, originals, separate editable U15/U16/U17 and dialogue layers, mobile preview, manifest and QA, actual private downloadable archive. Do not mark candidates owner approved.",
       "limitations": "EP02-007 archive pending independent receipt/review; exact existing exterior reference must be available to worker. No public deployment or overwrite."
+    },
+    {
+      "id": "EP02-009",
+      "status": "ready_for_user_dispatch",
+      "scope": "Final EP02 batch 066–080: 15 new artwork units (066 three strips), 3 exact-source quotation strips at 075, 1 exact-source memory inset at 076, standalone U19 at 071, editable U18/U20/U21 and text layers. Preserve 001–065.",
+      "depends_on": [
+        "PF-015",
+        "EP02-008"
+      ],
+      "approval": "Consolidated episode review only; provisional candidates allowed in private preview. No per-batch owner approval.",
+      "acceptance": "Versioned originals and artwork WebPs, source-derived crops and editable overlays, private mobile reading preview, manifest, QA and verified accessible archive registered in designated records. On successful completion respond exactly done, no user-facing report.",
+      "limitations": "EP02-007 archive remains unreceived; EP02-008 completion not verified. Worker must check prior records and finish outstanding dependencies without regenerating valid existing artwork. No public deployment or canonical approval."
     }
   ],
   "next": "PF-015 private readiness review. PF-014 proposals pending. Episode artwork held. PF-012 separate.",
