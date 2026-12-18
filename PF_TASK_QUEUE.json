@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "canonical_repository": "igomgombear-source/webtoon",
   "management_branch": "pf-handoff",
   "approval_ledger": "PF_APPROVAL_LEDGER.json",
@@ -458,7 +458,7 @@
     {
       "id": "EP03-001",
       "date": "2026-12-18",
-      "status": "assigned_pending_worker",
+      "status": "completed_verified_pending_director_review",
       "owner_approved": false,
       "depends_on": [
         "PF-015",
@@ -467,14 +467,35 @@
       ],
       "scope": "EP03 readiness review (cut-by-cut asset/reuse/space/continuity plan and batch plan). No new artwork.",
       "acceptance": "Private ZIP in Library plus records in designated files; worker replies exactly done.",
-      "limitations": "Assignment issued by director; worker delivery not yet received or verified."
+      "limitations": "Planning only. No artwork, editor runtime, device or visual acceptance tests. Batch history from integrated records. Individual approvals, candidate continuity and a future dependent source remain open per private Decisions and Conflicts. No approval or deployment.",
+      "assignment_snapshot": {
+        "id": "EP03-001",
+        "date": "2026-12-18",
+        "status": "assigned_pending_worker",
+        "owner_approved": false,
+        "depends_on": [
+          "PF-015",
+          "PF-016",
+          "EP02-010"
+        ],
+        "scope": "EP03 readiness review (cut-by-cut asset/reuse/space/continuity plan and batch plan). No new artwork.",
+        "acceptance": "Private ZIP in Library plus records in designated files; worker replies exactly done.",
+        "limitations": "Assignment issued by director; worker delivery not yet received or verified."
+      },
+      "completed": "2026-12-19",
+      "archive": "EP03-001_Private_v01.zip",
+      "location": "/웹툰 <마지막 접속>/EP03-001_Private_v01.zip",
+      "private_library": "https://chatgpt.com/library?file_id=libfile_463c0c6e0d1481918a21988f12ff99d1&account_id=personal",
+      "bytes": 84263,
+      "sha256": "d8856b6e6c05fbc2bfab74cd168bb2903de6d7a5f6d85faf067ede64cbc1ee40",
+      "verification": "96 unique frozen cuts, CSV round trip and 8 batch ranges passed. All referenced files hashed. 20 PF-016 source prefixes matched. EP02-010 manifest and 95 production hashes matched. Library readback byte-identical, CRC 9/9, manifest 8/8 and SHA-256 passed. No verification errors."
     }
   ],
-  "next": "Owner consolidated review of EP02-010 reading edition (EP02 001–080). Director records reconciled 2026-12-18. Parallel: EP03 readiness review before any EP03 artwork. PF-014 proposals, EP02-003/004 candidate approvals pending until consolidated review. EP03-001 assigned.",
+  "next": "Owner consolidated review of EP02-010 reading edition (EP02 001–080). Director records reconciled 2026-12-18.  PF-014 proposals, EP02-003/004 candidate approvals pending until consolidated review. EP03-001 delivered for director review.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
-    "EP03 readiness review (to be assigned)",
+    "Director review of EP03-001 private readiness package",
     "Studio recovery paused"
   ],
   "owner_review_policy": "2026-12-16 owner changed approval cadence: continue episode production without requesting owner approval after each batch. Director/worker QA, version preservation, actual file delivery, and manifest tracking remain mandatory. Assemble completed panels and editable overlays into a private full-episode reading preview for one consolidated owner review. Interim candidates may be used in that private preview without being marked owner-approved. Existing explicit approvals remain valid; earlier pending candidates stay pending until consolidated review. Record minor issues for final review; escalate only genuine blockers that cannot be resolved within established canon. No public merge, deployment, or overwrite of approved artwork authorized.",
