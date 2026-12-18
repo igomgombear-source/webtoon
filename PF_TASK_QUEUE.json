@@ -348,7 +348,7 @@
     },
     {
       "id": "EP02-007",
-      "status": "worker_reported_complete_archive_pending",
+      "status": "recovered_private_candidate",
       "scope": "Batch 04: panels 039–050, twelve new main artwork candidates and one exact EP01-041 inset crop; funeral exterior, altar, reception room. Preserve 001–038. Use approved storyboard and PF-015. Minimal scene-specific geometry only.",
       "depends_on": [
         "PF-015",
@@ -357,7 +357,13 @@
       "approval": "Owner authorized continued batch production with consolidated full-episode private preview review; no per-batch owner approval required. Candidates remain unapproved until review.",
       "acceptance": "12 versioned artwork-only WebPs, original images, separately editable inset and dialogue layers, mobile preview, manifest, QA, actual private downloadable ZIP or Library link; verify each original immediately on save.",
       "limitations": "Funeral layouts and incidental details are production candidates; no approved source substitutions, storyboard modifications, public integration or deployment. Worker dispatch pending.",
-      "worker_report": "039–050 completed, owner-requested funeral entrance sign included; reported ZIP 87.1 MB and CRC pass; minor tableware and device QA deferred. Actual archive not received, no independent verification."
+      "worker_report": "039–050 completed, owner-requested funeral entrance sign included; reported ZIP 87.1 MB and CRC pass; minor tableware and device QA deferred. Actual archive not received, no independent verification.",
+      "recovered_by_EP02_010": {
+        "sha256": "b290ed3b16963ddd2a6170b369fd322e62d36f82614d993d05157efa8bf68cab",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_3b35ff081ab88191907e5e2fd1a8edc6&account_id=personal",
+        "entries": 53,
+        "crc": "pass"
+      }
     },
     {
       "id": "EP02-008",
@@ -414,6 +420,33 @@
         "errors_and_fixes": "070 counter perspective corrected in 070b. Repositioned first quotation and corrected between-panel proof clipping and fractional layout parsing. Original versions retained.",
         "limitations_and_unfinished": "Provisional phone UI. U10 excerpt typeset from original data. Review small furniture, hand, stain contour and light differences as a full episode. Chromium executable absent, physical-device timing, font substitution and consolidated owner review pending. Full-episode assembly is a subsequent task."
       }
+    },
+    {
+      "id": "EP02-010",
+      "date": "2026-12-18",
+      "status": "ready_for_consolidated_user_review",
+      "owner_approved": false,
+      "scope": "EP02 001–080 private integration, no changes to EP01, Studio, original assets or storyboard. No deployment.",
+      "files": [
+        {
+          "location": "/웹툰 <마지막 접속>/EP02-010_Reading_v01.html",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_e668825a686c8191a6d9c3306866e60d&account_id=personal",
+          "bytes": 147423676,
+          "sha256": "45675181990df95c06b8d67220bf8cd718969091c22f921ddab2619879b6ff9f"
+        },
+        {
+          "location": "/웹툰 <마지막 접속>/EP02-010_Private_v01.zip",
+          "library_url": "https://chatgpt.com/library?file_id=libfile_f28862e9c35c81918f317fa9a9301969&account_id=personal",
+          "bytes": 113776175,
+          "sha256": "9f4a1d78d7684690c2fe2220ad52061ebc36b4af3635d1d3327450c84d1019b0"
+        }
+      ],
+      "access": "Download standalone HTML and open in browser, or extract ZIP completely and open index.html. Append #edit and reload for separate editing mode. No controls in normal reader.",
+      "versions": "004 v01 retained and provisional per ledger, 005 v02 main and 006 v01 approved artwork, 007–009 v01 private candidates. UI proposals provisional. 021 alt excluded.",
+      "records": "manifest.json, records/production.json (95 unit paths, version folders and hashes), batches.json, transitions.json, browser.json, final.json, dialogue.json, ep02-edits.json, QA.md under records. Batch QA retained.",
+      "verification": "Both Library downloads SHA256 matched. 259 ZIP entries CRC OK and 258 member hashes checked. All six source ZIPs CRC OK. 80/80 IDs, 95/95 unique units including 3 memory insets, split panels, 3 quotations and 2 UI screens. 90 blocks and all transitions checked against PF-015. 62 dialogue/monologue/banner entries matched in order ignoring whitespace. Headless Chrome on Windows, both editions at 320/360/390/430/768 widths, 102 images decoded each run, scroll endpoints 33216/37369/40483/44635/74740, no missing paths, horizontal text overflow, main image aspect errors or JS errors. Both appearance effects reached full visibility with dwell. Editor v2 adapter mapped 61 lines and selection/position input tested.",
+      "limitations": "Physical device font, memory, touch and Studio round trip untested. Visual continuity and tail/face relationships rely on prior per-cut inspection plus new automated layout and source checks. Consolidated review should check 007 desk/foot, 009 island visibility, 021–024 phone, 027/029 band and prop offsets, 030/033/036 seating, 044 boundary, reception tableware, 056 sleeves, 058–065 phone details and 072–080 stain. No missing units. Large HTML may require extracted version on constrained devices.",
+      "errors": "Offline certificate status and UTF encoding resolved, source hashes checked. Raised boundary lettering stacking at 010/014/044. No artwork edits."
     }
   ],
   "next": "PF-015 private readiness review. PF-014 proposals pending. Episode artwork held. PF-012 separate.",
