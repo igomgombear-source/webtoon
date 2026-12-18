@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-18",
   "canonical_repository": "igomgombear-source/webtoon",
   "management_branch": "pf-handoff",
   "approval_ledger": "PF_APPROVAL_LEDGER.json",
@@ -446,14 +446,21 @@
       "records": "manifest.json, records/production.json (95 unit paths, version folders and hashes), batches.json, transitions.json, browser.json, final.json, dialogue.json, ep02-edits.json, QA.md under records. Batch QA retained.",
       "verification": "Both Library downloads SHA256 matched. 259 ZIP entries CRC OK and 258 member hashes checked. All six source ZIPs CRC OK. 80/80 IDs, 95/95 unique units including 3 memory insets, split panels, 3 quotations and 2 UI screens. 90 blocks and all transitions checked against PF-015. 62 dialogue/monologue/banner entries matched in order ignoring whitespace. Headless Chrome on Windows, both editions at 320/360/390/430/768 widths, 102 images decoded each run, scroll endpoints 33216/37369/40483/44635/74740, no missing paths, horizontal text overflow, main image aspect errors or JS errors. Both appearance effects reached full visibility with dwell. Editor v2 adapter mapped 61 lines and selection/position input tested.",
       "limitations": "Physical device font, memory, touch and Studio round trip untested. Visual continuity and tail/face relationships rely on prior per-cut inspection plus new automated layout and source checks. Consolidated review should check 007 desk/foot, 009 island visibility, 021–024 phone, 027/029 band and prop offsets, 030/033/036 seating, 044 boundary, reception tableware, 056 sleeves, 058–065 phone details and 072–080 stain. No missing units. Large HTML may require extracted version on constrained devices.",
-      "errors": "Offline certificate status and UTF encoding resolved, source hashes checked. Raised boundary lettering stacking at 010/014/044. No artwork edits."
+      "errors": "Offline certificate status and UTF encoding resolved, source hashes checked. Raised boundary lettering stacking at 010/014/044. No artwork edits.",
+      "director_review": {
+        "date": "2026-12-18",
+        "method": "GitHub records only; Library files (HTML 147,423,676 B, ZIP 113,776,175 B) not accessible to director in this session and not independently opened.",
+        "state": "production_completed; worker-verified; director record-verified only; ready_for_consolidated_user_review; not owner-approved",
+        "record_gaps_fixed": "PF_HANDOFF.md and ledger lacked EP02-010 entry; queue updated/next/waiting_for were stale (2026-12-13). Corrected.",
+        "open_items": "EP02-007/008/009 remain private candidates, not owner-approved. Consolidated review checklist per limitations field."
+      }
     }
   ],
-  "next": "PF-015 private readiness review. PF-014 proposals pending. Episode artwork held. PF-012 separate.",
+  "next": "Owner consolidated review of EP02-010 reading edition (EP02 001–080). Director records reconciled 2026-12-18. Parallel: EP03 readiness review before any EP03 artwork. PF-014 proposals, EP02-003/004 candidate approvals pending until consolidated review.",
   "waiting_for": [
-    "PF-013A background and scale sheets review, D1–D3 and remaining spatial decisions",
-    "Resolve EP02-REF-01 conflicts and obtain new authority before revising art",
-    "Other candidates final approval remains pending",
+    "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
+    "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
+    "EP03 readiness review (to be assigned)",
     "Studio recovery paused"
   ],
   "owner_review_policy": "2026-12-16 owner changed approval cadence: continue episode production without requesting owner approval after each batch. Director/worker QA, version preservation, actual file delivery, and manifest tracking remain mandatory. Assemble completed panels and editable overlays into a private full-episode reading preview for one consolidated owner review. Interim candidates may be used in that private preview without being marked owner-approved. Existing explicit approvals remain valid; earlier pending candidates stay pending until consolidated review. Record minor issues for final review; escalate only genuine blockers that cannot be resolved within established canon. No public merge, deployment, or overwrite of approved artwork authorized.",
