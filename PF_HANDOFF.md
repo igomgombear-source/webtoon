@@ -206,3 +206,15 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - 2026-12-16 / EP02-009 / final artwork batch 066–080 queued after checking approved storyboard and PF-015. 15 new artwork units, 4 exact-source derivatives, standalone U19, editable U18/U20/U21. Register accessible private archive and QA in designated records; successful worker response exactly done, no user-facing report. EP02-007 receipt and EP02-008 completion remain unverified; no new approval or publication.
 
 - 2026-12-18 / Director takeover / New director assumed project. Reviewed EP02-010 record (task queue). EP02-010 Reading_v01.html (sha256 45675181…9f) and Private_v01.zip (sha256 9f4a1d78…b0) registered in Library; worker-reported verification: 80/80 IDs, 95/95 units, 259 ZIP entries CRC, Chrome widths 320–768, no missing paths. Director verified records only; Library files not accessible this session, not independently opened. Status: ready for consolidated user review, owner_approved false. Records gap fixed (handoff/queue had no EP02-010 sync). EP02-007/008/009 and EP02-003/004, PF-014 proposals remain pending until consolidated review. No artwork, approval, deployment or public change. Next: owner review EP02; EP03 readiness review in parallel, no EP03 artwork before it.
+
+
+## EP03-001 · 2026-12-19 · Readiness review delivered
+
+- completed — 2026-12-19
+- archive — EP03-001_Private_v01.zip
+- location — /웹툰 <마지막 접속>/EP03-001_Private_v01.zip
+- private_library — https://chatgpt.com/library?file_id=libfile_463c0c6e0d1481918a21988f12ff99d1&account_id=personal
+- bytes — 84263
+- sha256 — d8856b6e6c05fbc2bfab74cd168bb2903de6d7a5f6d85faf067ede64cbc1ee40
+- verification — 96 unique frozen cuts, CSV round trip and 8 batch ranges passed. All referenced files hashed. 20 PF-016 source prefixes matched. EP02-010 manifest and 95 production hashes matched. Library readback byte-identical, CRC 9/9, manifest 8/8 and SHA-256 passed. No verification errors.
+- limitations — Planning only. No artwork, editor runtime, device or visual acceptance tests. Batch history from integrated records. Individual approvals, candidate continuity and a future dependent source remain open per private Decisions and Conflicts. No approval or deployment.
