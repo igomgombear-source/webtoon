@@ -454,9 +454,23 @@
         "record_gaps_fixed": "PF_HANDOFF.md and ledger lacked EP02-010 entry; queue updated/next/waiting_for were stale (2026-12-13). Corrected.",
         "open_items": "EP02-007/008/009 remain private candidates, not owner-approved. Consolidated review checklist per limitations field."
       }
+    },
+    {
+      "id": "EP03-001",
+      "date": "2026-12-18",
+      "status": "assigned_pending_worker",
+      "owner_approved": false,
+      "depends_on": [
+        "PF-015",
+        "PF-016",
+        "EP02-010"
+      ],
+      "scope": "EP03 readiness review (cut-by-cut asset/reuse/space/continuity plan and batch plan). No new artwork.",
+      "acceptance": "Private ZIP in Library plus records in designated files; worker replies exactly done.",
+      "limitations": "Assignment issued by director; worker delivery not yet received or verified."
     }
   ],
-  "next": "Owner consolidated review of EP02-010 reading edition (EP02 001–080). Director records reconciled 2026-12-18. Parallel: EP03 readiness review before any EP03 artwork. PF-014 proposals, EP02-003/004 candidate approvals pending until consolidated review.",
+  "next": "Owner consolidated review of EP02-010 reading edition (EP02 001–080). Director records reconciled 2026-12-18. Parallel: EP03 readiness review before any EP03 artwork. PF-014 proposals, EP02-003/004 candidate approvals pending until consolidated review. EP03-001 assigned.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
