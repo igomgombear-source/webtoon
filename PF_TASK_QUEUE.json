@@ -458,7 +458,7 @@
     {
       "id": "EP03-001",
       "date": "2026-12-18",
-      "status": "completed_verified_pending_director_review",
+      "status": "completed_record_verified_director",
       "owner_approved": false,
       "depends_on": [
         "PF-015",
@@ -488,10 +488,28 @@
       "private_library": "https://chatgpt.com/library?file_id=libfile_463c0c6e0d1481918a21988f12ff99d1&account_id=personal",
       "bytes": 84263,
       "sha256": "d8856b6e6c05fbc2bfab74cd168bb2903de6d7a5f6d85faf067ede64cbc1ee40",
-      "verification": "96 unique frozen cuts, CSV round trip and 8 batch ranges passed. All referenced files hashed. 20 PF-016 source prefixes matched. EP02-010 manifest and 95 production hashes matched. Library readback byte-identical, CRC 9/9, manifest 8/8 and SHA-256 passed. No verification errors."
+      "verification": "96 unique frozen cuts, CSV round trip and 8 batch ranges passed. All referenced files hashed. 20 PF-016 source prefixes matched. EP02-010 manifest and 95 production hashes matched. Library readback byte-identical, CRC 9/9, manifest 8/8 and SHA-256 passed. No verification errors.",
+      "director_review": {
+        "date": "2026-12-19",
+        "method": "GitHub records only; private ZIP (84,263 B) in Library not opened by director this session.",
+        "result": "Records consistent with assignment: 96 cuts, 8 batch ranges, hashes and readback reported verified by worker. Contents not independently inspected."
+      }
+    },
+    {
+      "id": "EP03-002",
+      "date": "2026-12-19",
+      "status": "assigned_pending_worker",
+      "owner_approved": false,
+      "depends_on": [
+        "EP03-001",
+        "EP02-010"
+      ],
+      "scope": "EP03 Batch 1 (first range in EP03-001 batch plan): final artwork, editable overlays, private reading preview of batch. Cuts blocked by open owner decisions excluded and recorded.",
+      "acceptance": "Versioned originals and WebPs, manifest, QA, verified private archive registered; worker replies exactly done.",
+      "limitations": "Assigned by director; delivery not received."
     }
   ],
-  "next": "Owner consolidated review of EP02-010 reading edition (EP02 001–080). Director records reconciled 2026-12-18.  PF-014 proposals, EP02-003/004 candidate approvals pending until consolidated review. EP03-001 delivered for director review.",
+  "next": "Owner consolidated review of EP02-010. EP03-002 (batch 1) in production. EP03 owner decisions per EP03-001 private Decisions list pending.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",

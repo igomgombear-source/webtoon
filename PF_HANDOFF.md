@@ -218,3 +218,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - sha256 — d8856b6e6c05fbc2bfab74cd168bb2903de6d7a5f6d85faf067ede64cbc1ee40
 - verification — 96 unique frozen cuts, CSV round trip and 8 batch ranges passed. All referenced files hashed. 20 PF-016 source prefixes matched. EP02-010 manifest and 95 production hashes matched. Library readback byte-identical, CRC 9/9, manifest 8/8 and SHA-256 passed. No verification errors.
 - limitations — Planning only. No artwork, editor runtime, device or visual acceptance tests. Batch history from integrated records. Individual approvals, candidate continuity and a future dependent source remain open per private Decisions and Conflicts. No approval or deployment.
+
+- 2026-12-19 / Director / EP03-001 record-verified (ZIP contents not opened by director). EP03-002 assigned: Batch 1 artwork per EP03-001 plan, no per-batch owner approval per 2026-12-16 cadence; blocked cuts excluded and recorded. No approval, deployment or public change.
