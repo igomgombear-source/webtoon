@@ -220,3 +220,18 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - limitations — Planning only. No artwork, editor runtime, device or visual acceptance tests. Batch history from integrated records. Individual approvals, candidate continuity and a future dependent source remain open per private Decisions and Conflicts. No approval or deployment.
 
 - 2026-12-19 / Director / EP03-001 record-verified (ZIP contents not opened by director). EP03-002 assigned: Batch 1 artwork per EP03-001 plan, no per-batch owner approval per 2026-12-16 cadence; blocked cuts excluded and recorded. No approval, deployment or public change.
+
+
+## EP03-002 · 2026-12-19 · Conditional delivery with exclusions
+
+- completed — 2026-12-19
+- archive — EP03-002_Private_v01.zip
+- location — /웹툰 <마지막 접속>/EP03-002_Private_v01.zip
+- private_library — https://chatgpt.com/library?file_id=libfile_b2bda92fceb08191804375fc4faaf48c&account_id=personal
+- bytes — 2214158
+- sha256 — d8b65d58d4423367c88be728edeebae5983f1262b983ef740bef480010a6ce09
+- coverage — Batch 1 conditional delivery, 12 accounted for, 11 excluded. No new illustrations or approval changes. Private index.html contains 012 only.
+- per_cut — {"001":"excluded D1","002":"excluded D4 shared placement dependency","003":"excluded D4 shared placement dependency","004":"excluded D4 shared placement dependency","005":"excluded D4 shared placement dependency","006":"excluded D4 shared placement dependency","007":"excluded D4 shared placement dependency","008":"excluded D4 shared placement dependency","009":"excluded D4 shared placement dependency","010":"excluded D4 shared placement dependency","011":"excluded D4 shared placement dependency","012":"delivered a+b exact derivatives v01, unapproved"}
+- verification — Library readback byte identical. CRC 14/14, internal hashes 13/13 passed. 2 PNG and 2 lossless WebP decoded 1080 square, zero RGB pixel differences against source regions. SVG bounds and Korean line checks passed.
+- errors_fixes — Chromium binary absent. Used Node DOM simulation plus static XML and Noto glyph bounds checks. No art corrections.
+- limitations — Five widths arithmetic only. Browser, runtime font substitution, device, editor round trip and visual acceptance unverified. Revisit 001 after D1 and 002–011 after D4 per private exclusions. Adjacent transition 011–012 pending.
