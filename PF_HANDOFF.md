@@ -237,3 +237,18 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - limitations — Five widths arithmetic only. Browser, runtime font substitution, device, editor round trip and visual acceptance unverified. Revisit 001 after D1 and 002–011 after D4 per private exclusions. Adjacent transition 011–012 pending.
 
 - 2026-12-20 / Director / EP03-002 record-reviewed: 012 delivered, 001–011 excluded (D1, D4). Owner directed continued production, owner reviews at consolidation. EP03-003 assigned: provisional D1/D4 resolution within canon, draw 001–011, then Batch 2. No approval or deployment.
+
+
+## EP03-003 · 2026-12-20 · Private candidate delivery
+
+- completed — 2026-12-20
+- archive — EP03-003_Private_v01.zip
+- location — /웹툰 <마지막 접속>/EP03-003_Private_v01.zip
+- private_library — https://chatgpt.com/library?file_id=libfile_8ce9931093788191b6c0cf41e977acb6&account_id=personal
+- bytes — 142871510
+- sha256 — 610e7010411b483bbd674016af935d6f0120748ef7acd50ebcf592eddbf20adf
+- coverage — 001–024 in private index.html. 001 reused 5 rows, 002–011 and 013–024 new candidates, 012 retained unchanged. No exclusions. 008 and 021 include source derivatives. Detailed per-file hashes and versions in records/status.json and production.json.
+- decisions — D1 001, D4 002–011 and 013–017, D2 018–024, D5 applicable props and layers: provisional — review at consolidated owner review. See private Decisions.md. No owner approval.
+- verification — Library re-download byte equal, SHA-256 matched, CRC 157/157 and manifest 156/156 passed. 59 PNG, 43 WebP and 35 SVG decoded. Cut ratios, derivatives RGB equality, retained files, local image paths, 29 panels, 27 lettering entries, 8 projected screens at five synthetic widths checked. Adjacent review includes 011/012 and 012/013.
+- errors_fixes — Reference path, metadata key and version-selection errors corrected and rerun. 007/009/010/016/018/023/024 v02 selected, earlier versions retained. Browser unavailable, static and Node geometry checks used.
+- limitations — Physical devices, browser layout, effective fonts, editor round trip, fine occlusion, prop contacts and owner visual acceptance pending. See QA.md and Continuity.md. Studio and deployment unchanged.
