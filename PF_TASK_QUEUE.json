@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "canonical_repository": "igomgombear-source/webtoon",
   "management_branch": "pf-handoff",
   "approval_ledger": "PF_APPROVAL_LEDGER.json",
@@ -543,9 +543,20 @@
       },
       "verification": "Library readback byte identical. CRC 14/14, internal hashes 13/13 passed. 2 PNG and 2 lossless WebP decoded 1080 square, zero RGB pixel differences against source regions. SVG bounds and Korean line checks passed.",
       "errors_fixes": "Chromium binary absent. Used Node DOM simulation plus static XML and Noto glyph bounds checks. No art corrections."
+    },
+    {
+      "id": "EP03-003",
+      "date": "2026-12-20",
+      "status": "assigned_pending_worker",
+      "owner_approved": false,
+      "depends_on": [
+        "EP03-002"
+      ],
+      "scope": "Resolve D1/D4 provisionally within canon (recommended defaults), draw EP03 cuts 001–011 excluded in EP03-002, then EP03 Batch 2. Provisional decisions flagged for consolidated owner review.",
+      "limitations": "Assigned by director; delivery not received."
     }
   ],
-  "next": "Owner consolidated review of EP02-010. EP03-002 conditional package delivered. Director review pending. EP03 owner decisions per EP03-001 private Decisions list pending.",
+  "next": "EP03-003 in production. Owner consolidated reviews EP02-010 and later EP03.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",

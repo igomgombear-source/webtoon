@@ -235,3 +235,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - verification — Library readback byte identical. CRC 14/14, internal hashes 13/13 passed. 2 PNG and 2 lossless WebP decoded 1080 square, zero RGB pixel differences against source regions. SVG bounds and Korean line checks passed.
 - errors_fixes — Chromium binary absent. Used Node DOM simulation plus static XML and Noto glyph bounds checks. No art corrections.
 - limitations — Five widths arithmetic only. Browser, runtime font substitution, device, editor round trip and visual acceptance unverified. Revisit 001 after D1 and 002–011 after D4 per private exclusions. Adjacent transition 011–012 pending.
+
+- 2026-12-20 / Director / EP03-002 record-reviewed: 012 delivered, 001–011 excluded (D1, D4). Owner directed continued production, owner reviews at consolidation. EP03-003 assigned: provisional D1/D4 resolution within canon, draw 001–011, then Batch 2. No approval or deployment.
