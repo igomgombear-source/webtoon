@@ -574,10 +574,22 @@
       "coverage": "001–024 in private index.html. 001 reused 5 rows, 002–011 and 013–024 new candidates, 012 retained unchanged. No exclusions. 008 and 021 include source derivatives. Detailed per-file hashes and versions in records/status.json and production.json.",
       "decisions": "D1 001, D4 002–011 and 013–017, D2 018–024, D5 applicable props and layers: provisional — review at consolidated owner review. See private Decisions.md. No owner approval.",
       "verification": "Library re-download byte equal, SHA-256 matched, CRC 157/157 and manifest 156/156 passed. 59 PNG, 43 WebP and 35 SVG decoded. Cut ratios, derivatives RGB equality, retained files, local image paths, 29 panels, 27 lettering entries, 8 projected screens at five synthetic widths checked. Adjacent review includes 011/012 and 012/013.",
-      "errors_fixes": "Reference path, metadata key and version-selection errors corrected and rerun. 007/009/010/016/018/023/024 v02 selected, earlier versions retained. Browser unavailable, static and Node geometry checks used."
+      "errors_fixes": "Reference path, metadata key and version-selection errors corrected and rerun. 007/009/010/016/018/023/024 v02 selected, earlier versions retained. Browser unavailable, static and Node geometry checks used.",
+      "director_review": "2026-12-20 record-verified; coverage 001–024 no exclusions; ZIP not opened by director."
+    },
+    {
+      "id": "EP03-004",
+      "date": "2026-12-20",
+      "status": "assigned_pending_worker",
+      "owner_approved": false,
+      "depends_on": [
+        "EP03-003"
+      ],
+      "scope": "EP03 Batch 3 (third range in EP03-001 plan), provisional decisions per canon.",
+      "limitations": "Assigned by director; delivery not received."
     }
   ],
-  "next": "EP03-003 delivered for director review. Owner consolidated reviews EP02-010 and later EP03.",
+  "next": "EP03-004 in production. Owner consolidated review of EP02-010 and later EP03.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",

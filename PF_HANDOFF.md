@@ -252,3 +252,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - verification — Library re-download byte equal, SHA-256 matched, CRC 157/157 and manifest 156/156 passed. 59 PNG, 43 WebP and 35 SVG decoded. Cut ratios, derivatives RGB equality, retained files, local image paths, 29 panels, 27 lettering entries, 8 projected screens at five synthetic widths checked. Adjacent review includes 011/012 and 012/013.
 - errors_fixes — Reference path, metadata key and version-selection errors corrected and rerun. 007/009/010/016/018/023/024 v02 selected, earlier versions retained. Browser unavailable, static and Node geometry checks used.
 - limitations — Physical devices, browser layout, effective fonts, editor round trip, fine occlusion, prop contacts and owner visual acceptance pending. See QA.md and Continuity.md. Studio and deployment unchanged.
+
+- 2026-12-20 / Director / EP03-003 record-verified (001–024 delivered, no exclusions, provisional D1/D2/D4/D5). EP03-004 (Batch 3) assigned. No approval or deployment.
