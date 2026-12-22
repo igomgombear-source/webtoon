@@ -580,14 +580,36 @@
     {
       "id": "EP03-004",
       "date": "2026-12-20",
-      "status": "reissued_pending_worker",
+      "status": "delivered_verified_pending_consolidated_review",
       "owner_approved": false,
       "depends_on": [
         "EP03-003"
       ],
       "scope": "EP03 Batch 3 (third range in EP03-001 plan), provisional decisions per canon.",
-      "limitations": "Assigned by director; delivery not received.",
-      "director_review": "2026-12-23: worker status check found no local production files, no Library archive and no delivery commit; whether production started is unknown. Prior done message void. Worker could not read the batch plan (DNS failure). Reissued with source-access check first."
+      "limitations": "Browser executable unavailable. Live editor round trip, device typography, motion, 032 inset occlusion, 037 phone readability, fine hand contact and consolidated owner review pending.",
+      "director_review": "2026-12-23: worker status check found no local production files, no Library archive and no delivery commit; whether production started is unknown. Prior done message void. Worker could not read the batch plan (DNS failure). Reissued with source-access check first.",
+      "assignment_snapshot": {
+        "id": "EP03-004",
+        "date": "2026-12-20",
+        "status": "reissued_pending_worker",
+        "owner_approved": false,
+        "depends_on": [
+          "EP03-003"
+        ],
+        "scope": "EP03 Batch 3 (third range in EP03-001 plan), provisional decisions per canon.",
+        "limitations": "Assigned by director; delivery not received.",
+        "director_review": "2026-12-23: worker status check found no local production files, no Library archive and no delivery commit; whether production started is unknown. Prior done message void. Worker could not read the batch plan (DNS failure). Reissued with source-access check first."
+      },
+      "completed": "2026-12-23",
+      "archive": "EP03-004_Private_v01.zip",
+      "location": "/웹툰 <마지막 접속>/EP03-004_Private_v01.zip",
+      "private_library": "https://chatgpt.com/library?file_id=libfile_1d5b2dd85bc08191ae37dacdddb8dc89&account_id=personal",
+      "bytes": 179856050,
+      "sha256": "60dfe38dc448dc297836a99d57cece677b771a9fd93a9802a7c775c203c18e8a",
+      "coverage": "025–037 complete, no exclusions. Recovered new art 026,027,034,035,037. Exact derivatives 032,036. Editable screens 025,028–031,033. Cumulative index 001–037.",
+      "verification": "Source archives matched. Library download byte-identical, CRC 195/195, SHA manifest 194/194. Image decode, SVG parsing, RGB and derivative checks, layout source and edit keys checked. Static composites reviewed.",
+      "decisions": "D1,D2,D4,D5 retained. 037 layout provisional — review at consolidated owner review. No approval or deployment.",
+      "errors_fixes": "Recovered saved artwork after disconnect. Corrected 027 contrast, 032 bubble placement and 037 screen edges. Kept earlier versions."
     },
     {
       "id": "EP03-005",
@@ -601,7 +623,7 @@
       "limitations": "Not sent to worker."
     }
   ],
-  "next": "EP03-004 reissued (Batch 3). EP03-005 on hold. Owner consolidated review of EP02-010 and later EP03.",
+  "next": "EP03-004 delivered. Director review and EP03-005 release pending. Owner consolidated review of EP02-010 and later EP03.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
