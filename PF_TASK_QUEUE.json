@@ -587,7 +587,7 @@
       ],
       "scope": "EP03 Batch 3 (third range in EP03-001 plan), provisional decisions per canon.",
       "limitations": "Browser executable unavailable. Live editor round trip, device typography, motion, 032 inset occlusion, 037 phone readability, fine hand contact and consolidated owner review pending.",
-      "director_review": "2026-12-23: worker status check found no local production files, no Library archive and no delivery commit; whether production started is unknown. Prior done message void. Worker could not read the batch plan (DNS failure). Reissued with source-access check first.",
+      "director_review": "2026-12-23: worker status check found no local production files, no Library archive and no delivery commit; whether production started is unknown. Prior done message void. Worker could not read the batch plan (DNS failure). Reissued with source-access check first. | 2026-12-23 later: reissued delivery record-verified, 025–037, no exclusions. ZIP not opened by director.",
       "assignment_snapshot": {
         "id": "EP03-004",
         "date": "2026-12-20",
@@ -614,16 +614,16 @@
     {
       "id": "EP03-005",
       "date": "2026-12-23",
-      "status": "on_hold_until_EP03-004_delivered",
+      "status": "assigned_pending_worker",
       "owner_approved": false,
       "depends_on": [
         "EP03-004"
       ],
-      "scope": "EP03 Batch 4 (fourth range in EP03-001 plan).",
-      "limitations": "Not sent to worker."
+      "scope": "EP03 Batch 4 (fourth range in EP03-001 plan), beginning at 038.",
+      "limitations": "Assigned by director; delivery not received."
     }
   ],
-  "next": "EP03-004 delivered. Director review and EP03-005 release pending. Owner consolidated review of EP02-010 and later EP03.",
+  "next": "EP03-005 (Batch 4) in production. Owner consolidated review of EP02-010 and later EP03.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
