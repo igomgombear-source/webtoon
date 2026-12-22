@@ -256,3 +256,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - 2026-12-20 / Director / EP03-003 record-verified (001–024 delivered, no exclusions, provisional D1/D2/D4/D5). EP03-004 (Batch 3) assigned. No approval or deployment.
 
 - 2026-12-23 / Director / EP03-004 reported done, but no delivery record exists on any remote branch; status unverified. EP03-005 assigned: close out EP03-004 first, then Batch 4. No approval or deployment.
+
+- 2026-12-23 / Director / EP03-004 worker status check: no local files, Library archive or delivery commit found; start of production unknown; batch plan unreadable (DNS failure). Prior done message void. EP03-004 reissued with source-access check; EP03-005 on hold, not sent.

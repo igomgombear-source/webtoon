@@ -580,28 +580,28 @@
     {
       "id": "EP03-004",
       "date": "2026-12-20",
-      "status": "done_claimed_no_delivery_record",
+      "status": "reissued_pending_worker",
       "owner_approved": false,
       "depends_on": [
         "EP03-003"
       ],
       "scope": "EP03 Batch 3 (third range in EP03-001 plan), provisional decisions per canon.",
       "limitations": "Assigned by director; delivery not received.",
-      "director_review": "2026-12-23: done message received, but no archive, hash, coverage or QA record on any remote branch. Not verified. Close-out required before EP03-005."
+      "director_review": "2026-12-23: worker status check found no local production files, no Library archive and no delivery commit; whether production started is unknown. Prior done message void. Worker could not read the batch plan (DNS failure). Reissued with source-access check first."
     },
     {
       "id": "EP03-005",
       "date": "2026-12-23",
-      "status": "assigned_pending_worker",
+      "status": "on_hold_until_EP03-004_delivered",
       "owner_approved": false,
       "depends_on": [
         "EP03-004"
       ],
-      "scope": "Close out EP03-004 delivery and records, then EP03 Batch 4 (fourth range in EP03-001 plan).",
-      "limitations": "Assigned by director; delivery not received."
+      "scope": "EP03 Batch 4 (fourth range in EP03-001 plan).",
+      "limitations": "Not sent to worker."
     }
   ],
-  "next": "EP03-004 close-out, then EP03-005 (Batch 4). Owner consolidated review of EP02-010 and later EP03.",
+  "next": "EP03-004 reissued (Batch 3). EP03-005 on hold. Owner consolidated review of EP02-010 and later EP03.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
