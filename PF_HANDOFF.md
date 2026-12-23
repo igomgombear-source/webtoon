@@ -270,3 +270,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - 2026-12-23 / Director / Owner agreed to larger production units: about 24 cuts per assignment, ending at scene boundaries, with a save and continuity checkpoint midway. EP03-006 scope extended to Batches 5–6.
 
 - 2026-12-23 / Director / EP03-006 reduced by owner to Batch 5 (050–061). Worker reports 050–059 saved; 050/057/058 continuity recheck, 060–061, upload and registration outstanding. Not verified.
+
+- 2026-12-23 / EP03-006 / Batch 5 only 050–061 delivered for consolidated review. EP03-006_Private_v02.zip (136560526 bytes), https://chatgpt.com/library?file_id=libfile_241d3101b67c8191ab8c5cfb9e46fed4&account_id=personal SHA-256 8d1af3a6960b01b156e7a1e8c3b1293b2af4c680ae8aa86cb7188ba6a458d6e7. Re-downloaded SHA256 match, CRC 224/224, manifest 223/223. Native RGB crop comparisons, full-resolution scan and 1:1 visual samples. Browser decoded 104 images. 050/057 v02, 058 v03 restores wall-facing paired desks and turned chairs. Archive v01 superseded. Device and editor round-trip pending. Consolidated review pending. No deployment.
