@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "canonical_repository": "igomgombear-source/webtoon",
   "management_branch": "pf-handoff",
   "approval_ledger": "PF_APPROVAL_LEDGER.json",
@@ -773,10 +773,33 @@
       "coverage": "Final Batch 8 086–096. 11 new selected panels, 091a source crop, 095 editable UI. No exclusions. Cumulative index 001–096 verified. Earlier PNG archive and individual hashes referenced.",
       "verification": "Re-download SHA256 matched, CRC 329/329, manifest 328/328. 138 raster decodes, RGB crop checks, native scan and 1:1 samples. Chrome 390 and 720: all 96 cuts, 157 images, 105 editing entries. Split alignment, UI reveal, ending text and 1400px black pause checked.",
       "errors_fixes": "096 v02 corrects rear camera; v01 retained. Lettering viewboxes matched to panels.",
-      "decisions": "Decisions.md consolidates provisional decisions by affected cut, including D1–D5 and inherited compositions and text reflows."
+      "decisions": "Decisions.md consolidates provisional decisions by affected cut, including D1–D5 and inherited compositions and text reflows.",
+      "director_review": "2026-12-24: record-verified, 086–096, no exclusions; EP03 artwork 96/96 delivered. ZIP not opened by director."
+    },
+    {
+      "id": "EP03-010",
+      "date": "2026-12-24",
+      "status": "assigned_pending_worker",
+      "owner_approved": false,
+      "depends_on": [
+        "EP03-009"
+      ],
+      "scope": "EP03 001–096 private integrated reading edition and whole-episode continuity check. No deployment.",
+      "limitations": "Assigned by director; delivery not received."
+    },
+    {
+      "id": "EP04-001",
+      "date": "2026-12-24",
+      "status": "assigned_pending_worker",
+      "owner_approved": false,
+      "depends_on": [
+        "EP03-010"
+      ],
+      "scope": "EP04 readiness review, 98 cuts. Planning only, no new artwork.",
+      "limitations": "Assigned by director with EP03-010; delivery not received."
     }
   ],
-  "next": "Director review of EP03-009 and consolidated owner review of EP02 and EP03.",
+  "next": "EP03-010 integration, then EP04-001 readiness review. Owner consolidated review of EP02-010 and EP03-010.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
