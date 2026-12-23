@@ -674,10 +674,22 @@
       "coverage": "Batch 5 only 050–061, 12 new, no exclusions. Cumulative 001–061. Prior PNGs referenced by archive and hashes.",
       "verification": "Re-downloaded SHA256 match, CRC 224/224, manifest 223/223. Native RGB crop comparisons, full-resolution scan and 1:1 visual samples. Browser decoded 104 images.",
       "errors_fixes": "050/057 v02, 058 v03 restores wall-facing paired desks and turned chairs. Archive v01 superseded.",
-      "decisions": "D1/D2/D4/D5, 037, 047 and 049 carried forward. 055 text reflow provisional."
+      "decisions": "D1/D2/D4/D5, 037, 047 and 049 carried forward. 055 text reflow provisional.",
+      "director_review": "2026-12-23: record-verified, 050–061, no exclusions. ZIP not opened by director."
+    },
+    {
+      "id": "EP03-007",
+      "date": "2026-12-23",
+      "status": "assigned_pending_worker",
+      "owner_approved": false,
+      "depends_on": [
+        "EP03-006"
+      ],
+      "scope": "EP03 Batch 6 only (sixth range in EP03-001 plan), beginning at 062.",
+      "limitations": "Assigned by director; delivery not received."
     }
   ],
-  "next": "Director review of EP03-006. Batch 6 separate assignment. Owner consolidated review pending.",
+  "next": "EP03-007 (Batch 6) in production. Owner consolidated review of EP02-010 and later EP03.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
