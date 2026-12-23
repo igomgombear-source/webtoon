@@ -740,10 +740,22 @@
       "coverage": "Batch 7 only 074–085, 12 new, no exclusions. Cumulative 001–085. Prior PNGs referenced by archive and hashes.",
       "verification": "Re-downloaded SHA256 match, CRC 295/295, manifest 294/294. 125 raster files decoded, RGB crops and both memory hashes checked, native scan and 1:1 outline samples. Chrome decoded 139 images. Insets and lettering edit tested.",
       "errors_fixes": "No split cuts. Separate frame for 080 enlargement. No confirmed outline defects.",
-      "decisions": "D1/D2/D4/D5, 037, 047, 049, 055, 069 and 072 carried forward. D3, 078/081 reflow and 085 source candidate provisional."
+      "decisions": "D1/D2/D4/D5, 037, 047, 049, 055, 069 and 072 carried forward. D3, 078/081 reflow and 085 source candidate provisional.",
+      "director_review": "2026-12-23: record-verified, 074–085, no exclusions. ZIP not opened by director."
+    },
+    {
+      "id": "EP03-009",
+      "date": "2026-12-23",
+      "status": "assigned_pending_worker",
+      "owner_approved": false,
+      "depends_on": [
+        "EP03-008"
+      ],
+      "scope": "EP03 Batch 8, final range in EP03-001 plan, 086–096.",
+      "limitations": "Assigned by director; delivery not received."
     }
   ],
-  "next": "Director review of EP03-008. Owner consolidated review pending.",
+  "next": "EP03-009 (Batch 8, final EP03 artwork) in production, then EP03 integrated reading edition. Owner consolidated review of EP02-010 and later EP03.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
