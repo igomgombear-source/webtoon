@@ -614,16 +614,37 @@
     {
       "id": "EP03-005",
       "date": "2026-12-23",
-      "status": "assigned_pending_worker",
+      "status": "delivered_verified_pending_consolidated_review",
       "owner_approved": false,
       "depends_on": [
         "EP03-004"
       ],
       "scope": "EP03 Batch 4 (fourth range in EP03-001 plan), beginning at 038.",
-      "limitations": "Assigned by director; delivery not received."
+      "limitations": "Device fonts, scrolling, motion, zoom, editor round trip and fine contact/occlusion pending. See QA.md. No approval or deployment.",
+      "assignment_snapshot": {
+        "id": "EP03-005",
+        "date": "2026-12-23",
+        "status": "assigned_pending_worker",
+        "owner_approved": false,
+        "depends_on": [
+          "EP03-004"
+        ],
+        "scope": "EP03 Batch 4 (fourth range in EP03-001 plan), beginning at 038.",
+        "limitations": "Assigned by director; delivery not received."
+      },
+      "completed": "2026-12-23",
+      "archive": "EP03-005_Private_v01.zip",
+      "location": "/웹툰 <마지막 접속>/EP03-005_Private_v01.zip",
+      "private_library": "https://chatgpt.com/library?file_id=libfile_42980a888bcc8191bc65a482b8c2577b&account_id=personal",
+      "bytes": 105792470,
+      "sha256": "0ed52ebd060c0bde5c1f807ab47cad8e025e4216f870abd1dc20a8b0f8224102",
+      "coverage": "038–049, 12 new cuts, no exclusions. 040 and 043 memory derivatives. Cumulative index 001–049, 69 earlier PNGs referenced by archive and individual hashes.",
+      "decisions": "D1/D2/D4/D5 and 037 maintained. 047 axis and 049 testimony provisional — review at consolidated owner review. 049 WebP SHA-256 1a0270ee7c1fd72d1ac4a918c23b01755adf62b5c530643d212fb9d5da974f23.",
+      "verification": "Library re-download SHA-256 matched. CRC 192/192, manifest 191/191. 14 PNG, 71 WebP, 77 SVG. RGB checks for cropped originals, screen masks and insets. Static renders and 44 lettering keys checked.",
+      "errors_fixes": "038 seated posture, 048 eyeline corrected in v02. 039/042/043 screen mattes v02. Retained prior versions. 044 duplicate prop removed."
     }
   ],
-  "next": "EP03-005 (Batch 4) in production. Owner consolidated review of EP02-010 and later EP03.",
+  "next": "EP03-005 delivered, pending director review. Consolidated owner review remains pending.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
