@@ -680,16 +680,37 @@
     {
       "id": "EP03-007",
       "date": "2026-12-23",
-      "status": "assigned_pending_worker",
+      "status": "delivered_verified_pending_consolidated_review",
       "owner_approved": false,
       "depends_on": [
         "EP03-006"
       ],
       "scope": "EP03 Batch 6 only (sixth range in EP03-001 plan), beginning at 062.",
-      "limitations": "Assigned by director; delivery not received."
+      "limitations": "Device and consolidated review pending. No deployment.",
+      "assignment_snapshot": {
+        "id": "EP03-007",
+        "date": "2026-12-23",
+        "status": "assigned_pending_worker",
+        "owner_approved": false,
+        "depends_on": [
+          "EP03-006"
+        ],
+        "scope": "EP03 Batch 6 only (sixth range in EP03-001 plan), beginning at 062.",
+        "limitations": "Assigned by director; delivery not received."
+      },
+      "completed": "2026-12-23",
+      "archive": "EP03-007_Private_v01.zip",
+      "location": "/웹툰 <마지막 접속>/EP03-007_Private_v01.zip",
+      "private_library": "https://chatgpt.com/library?file_id=libfile_a04b64eee3148191a6563688e3da9586&account_id=personal",
+      "bytes": 139321895,
+      "sha256": "09014b9a4a370bfdcffa3b16ae4e9856d51fc258109aff3d7cf961abbd13fd71",
+      "coverage": "Batch 6 only 062–073, 10 new cuts (11 panels), 062 reuses 049, 066 EP01 083 exact crop, no exclusions. Cumulative 001–073. Prior PNGs referenced by archive and hashes.",
+      "verification": "Re-downloaded SHA256 match, CRC 254/254, manifest 253/253. 110 raster files decoded, lossless RGB crop checks, native edge scan and 1:1 visual samples. Chrome decoded 121 images. Strike and split lettering edit tested.",
+      "errors_fixes": "070b crop02 removes upper discontinuity. Original retained.",
+      "decisions": "D1/D2/D4/D5, 037, 047, 049 and 055 carried forward. 069 framing and 072 line breaks provisional."
     }
   ],
-  "next": "EP03-007 (Batch 6) in production. Owner consolidated review of EP02-010 and later EP03.",
+  "next": "Director review of EP03-007. Owner consolidated review pending.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
