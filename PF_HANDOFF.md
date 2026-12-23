@@ -264,3 +264,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - 2026-12-23 / Director / EP03-004 record-verified (025–037, no exclusions; ZIP not opened by director). EP03-005 (Batch 4, from 038) released. No approval or deployment.
 
 - 2026-12-23 / EP03-005 / Verified private delivery 038–049, 12 new cuts, no exclusions. Cumulative 001–049. [EP03-005_Private_v01.zip](https://chatgpt.com/library?file_id=libfile_42980a888bcc8191bc65a482b8c2577b&account_id=personal) · 105792470 bytes · SHA-256 0ed52ebd060c0bde5c1f807ab47cad8e025e4216f870abd1dc20a8b0f8224102. Readback matched, CRC 192/192 and manifest 191/191. [Queue](PF_TASK_QUEUE.json) 7ebb902a. D1/D2/D4/D5 and 037 maintained. Device fonts, scrolling, motion, zoom, editor round trip and fine contact/occlusion pending. See QA.md. No approval or deployment.
+
+- 2026-12-23 / Director / EP03-005 record-verified (038–049, no exclusions; ZIP not opened by director). EP03-006 (Batch 5, from 050) assigned. No approval or deployment.
