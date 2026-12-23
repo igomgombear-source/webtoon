@@ -707,10 +707,22 @@
       "coverage": "Batch 6 only 062–073, 10 new cuts (11 panels), 062 reuses 049, 066 EP01 083 exact crop, no exclusions. Cumulative 001–073. Prior PNGs referenced by archive and hashes.",
       "verification": "Re-downloaded SHA256 match, CRC 254/254, manifest 253/253. 110 raster files decoded, lossless RGB crop checks, native edge scan and 1:1 visual samples. Chrome decoded 121 images. Strike and split lettering edit tested.",
       "errors_fixes": "070b crop02 removes upper discontinuity. Original retained.",
-      "decisions": "D1/D2/D4/D5, 037, 047, 049 and 055 carried forward. 069 framing and 072 line breaks provisional."
+      "decisions": "D1/D2/D4/D5, 037, 047, 049 and 055 carried forward. 069 framing and 072 line breaks provisional.",
+      "director_review": "2026-12-23: record-verified, 062–073, no exclusions. 062 depends on provisional 049. ZIP not opened by director."
+    },
+    {
+      "id": "EP03-008",
+      "date": "2026-12-23",
+      "status": "assigned_pending_worker",
+      "owner_approved": false,
+      "depends_on": [
+        "EP03-007"
+      ],
+      "scope": "EP03 Batch 7 only (seventh range in EP03-001 plan), beginning at 074.",
+      "limitations": "Assigned by director; delivery not received."
     }
   ],
-  "next": "Director review of EP03-007. Owner consolidated review pending.",
+  "next": "EP03-008 (Batch 7) in production. Owner consolidated review of EP02-010 and later EP03.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",

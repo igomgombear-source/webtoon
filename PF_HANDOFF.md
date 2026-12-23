@@ -276,3 +276,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - 2026-12-23 / Director / EP03-006 record-verified (050–061, no exclusions; ZIP not opened by director). EP03-007 (Batch 6, from 062) assigned as a single batch, following the owner's reduced batch size. No approval or deployment.
 
 - 2026-12-23 / EP03-007 / Batch 6 only 062–073 delivered for consolidated review. EP03-007_Private_v01.zip (139321895 bytes), https://chatgpt.com/library?file_id=libfile_a04b64eee3148191a6563688e3da9586&account_id=personal SHA-256 09014b9a4a370bfdcffa3b16ae4e9856d51fc258109aff3d7cf961abbd13fd71. Re-downloaded SHA256 match, CRC 254/254, manifest 253/253. 110 raster files decoded, lossless RGB crop checks, native edge scan and 1:1 visual samples. Chrome decoded 121 images. Strike and split lettering edit tested. 070b crop02 removes upper discontinuity. Original retained. Device and consolidated review pending. No deployment.
+
+- 2026-12-23 / Director / EP03-007 record-verified (062–073, no exclusions; ZIP not opened by director). 062 reuses provisional 049, so a change to 049 affects both. EP03-008 (Batch 7, from 074) assigned. No approval or deployment.
