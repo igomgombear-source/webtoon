@@ -268,3 +268,5 @@ EP02~06 최종 승인 문서의 원격 보관 여부 미확인. 원문 미공개
 - 2026-12-23 / Director / EP03-005 record-verified (038–049, no exclusions; ZIP not opened by director). EP03-006 (Batch 5, from 050) assigned. No approval or deployment.
 
 - 2026-12-23 / Director / Owner agreed to larger production units: about 24 cuts per assignment, ending at scene boundaries, with a save and continuity checkpoint midway. EP03-006 scope extended to Batches 5–6.
+
+- 2026-12-23 / Director / EP03-006 reduced by owner to Batch 5 (050–061). Worker reports 050–059 saved; 050/057/058 continuity recheck, 060–061, upload and registration outstanding. Not verified.

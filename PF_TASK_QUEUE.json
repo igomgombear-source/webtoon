@@ -647,16 +647,16 @@
     {
       "id": "EP03-006",
       "date": "2026-12-23",
-      "status": "assigned_pending_worker",
+      "status": "in_progress_partial_saved_not_registered",
       "owner_approved": false,
       "depends_on": [
         "EP03-005"
       ],
-      "scope": "EP03 Batches 5 and 6 (fifth and sixth ranges in EP03-001 plan), beginning at 050. Checkpoint after Batch 5.",
-      "limitations": "Assigned by director; delivery not received."
+      "scope": "EP03 Batch 5 only, 050–061 (owner reduced scope 2026-12-23). Batch 6 moves to a later assignment.",
+      "limitations": "Worker chat reports 050–059 saved with lossless conversion check passed; 050, 057, 058 continuity recheck open; 060–061, upload and registration held. Not verified by director."
     }
   ],
-  "next": "EP03-006 (Batches 5–6) in production. Owner consolidated review of EP02-010 and later EP03.",
+  "next": "Finish and register EP03-006 (050–061). Owner consolidated review of EP02-010 and later EP03.",
   "waiting_for": [
     "Owner consolidated review of EP02-010_Reading_v01.html / EP02-010_Private_v01.zip",
     "Owner decision on pending items: EP02-003, EP02-004, PF-014 proposals, 021 alternate",
